@@ -1,0 +1,3328 @@
+{
+    "content": [
+        {
+            "id": "6bb5f8f7",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "48",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "40",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "32",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "7cd47abf",
+                    "settings": {
+                        "title": "Services",
+                        "header_size": "h1",
+                        "align": "center",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 46,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.1399999999999999,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -1,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 38,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "62ff7dbf",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "12",
+                            "row": "12",
+                            "unit": "px",
+                            "isLinked": true,
+                            "size": 12
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "custom_css": "\nselector { display:flex !important; flex-wrap:wrap !important; }\nselector > .e-con { width: calc(50% - 8px) !important; max-width: calc(50% - 8px) !important; }\n@media (max-width: 767px) { selector > .e-con { width:100% !important; max-width:100% !important; } }"
+                    },
+                    "elements": [
+                        {
+                            "id": "4b483580",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_align_items": "center",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "18",
+                                    "right": "12",
+                                    "bottom": "18",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 25,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#f3f4f6",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "8",
+                                    "right": "8",
+                                    "bottom": "8",
+                                    "left": "8",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "4d8daa70",
+                                    "settings": {
+                                        "title": "BIM Consulting Services",
+                                        "header_size": "h3",
+                                        "align": "center",
+                                        "title_color": "#20293a",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.3500000000000001,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": -0.20000000000000001,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                        "link": {
+                                            "url": "#bim-consulting",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "5d4f090b",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_align_items": "center",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "18",
+                                    "right": "12",
+                                    "bottom": "18",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 25,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#f3f4f6",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "8",
+                                    "right": "8",
+                                    "bottom": "8",
+                                    "left": "8",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "50cafb82",
+                                    "settings": {
+                                        "title": "CAD Drafting Services",
+                                        "header_size": "h3",
+                                        "align": "center",
+                                        "title_color": "#20293a",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.3500000000000001,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": -0.20000000000000001,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                        "link": {
+                                            "url": "#cad-drafting",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "7bea658e",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_align_items": "center",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "18",
+                                    "right": "12",
+                                    "bottom": "18",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 25,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#f3f4f6",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "8",
+                                    "right": "8",
+                                    "bottom": "8",
+                                    "left": "8",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "416b6c23",
+                                    "settings": {
+                                        "title": "BIM Modeling Services",
+                                        "header_size": "h3",
+                                        "align": "center",
+                                        "title_color": "#20293a",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.3500000000000001,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": -0.20000000000000001,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                        "link": {
+                                            "url": "#bim-modeling",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "2543b690",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_align_items": "center",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "18",
+                                    "right": "12",
+                                    "bottom": "18",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 25,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#f3f4f6",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "8",
+                                    "right": "8",
+                                    "bottom": "8",
+                                    "left": "8",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "34ca5b55",
+                                    "settings": {
+                                        "title": "Deputation Services",
+                                        "header_size": "h3",
+                                        "align": "center",
+                                        "title_color": "#20293a",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.3500000000000001,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": -0.20000000000000001,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                        "link": {
+                                            "url": "#deputation",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "3db070a3",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "72",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "bim-consulting",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "background_background": "classic",
+                "background_color": "#f8f9fb",
+                "_element_id": "bim-consulting",
+                "css_id": "bim-consulting",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "44",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "20e7729b",
+                    "settings": {
+                        "anchor": "bim-consulting"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1b847d45",
+                    "settings": {
+                        "title": "BIM Consulting Services",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "76e273dd",
+                    "settings": {
+                        "anchor": "implementation-strategy"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "384ba51e",
+                    "settings": {
+                        "title": "Implementation & Strategy",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "266044b5",
+                    "settings": {
+                        "editor": "<ul><li><strong>BIM Setup:</strong> Transitioning your team from 2D CAD to 3D BIM workflows.</li><li><strong>Standards:</strong> Creating custom templates to keep projects organized.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "c518fcd",
+                    "settings": {
+                        "anchor": "bim-coordination"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6388b4a5",
+                    "settings": {
+                        "title": "Coordination & Clash Detection",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "693006c2",
+                    "settings": {
+                        "editor": "<ul><li><strong>Conflict Solving:</strong> Finding MEP and architectural overlaps (e.g., pipes hitting beams) before construction starts.</li><li><strong>Risk Reduction:</strong> Preventing expensive on-site rework by fixing issues in the digital model first.</li><li><strong>Coordination Meetings:</strong> Leading sessions to align all engineering disciplines.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "ba48ff4",
+                    "settings": {
+                        "anchor": "bim-3d-modeling"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "66368b41",
+                    "settings": {
+                        "title": "3D Modeling & Content Creation",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7a5b7150",
+                    "settings": {
+                        "editor": "<ul><li><strong>Detailed Models:</strong> Creating high-accuracy models (LOD 100-500) for design or implementation.</li><li><strong>Product Modeling:</strong> Creating \"smart\" Revit families for manufacturers to get specified by their design team.</li><li><strong>Scan-to-BIM:</strong> Converting laser scans of existing buildings into editable 3D models.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3d591990",
+                    "settings": {
+                        "anchor": "bim-others"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "251f6c07",
+                    "settings": {
+                        "title": "Other Specialized Services",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4c879fc0",
+                    "settings": {
+                        "editor": "<ul><li><strong>4D/5D BIM:</strong> Adding Time (schedules) and Cost (quantities/BOQ) to your 3D models.</li><li><strong>Facility Management:</strong> Preparing \"as-built\" models for long-term building maintenance.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "501512d0",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "72",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "cad-drafting",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "_element_id": "cad-drafting",
+                "css_id": "cad-drafting",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "44",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "216a0fd5",
+                    "settings": {
+                        "anchor": "cad-drafting"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6dfeb37d",
+                    "settings": {
+                        "title": "CAD Drafting Services",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "53070aa2",
+                    "settings": {
+                        "anchor": "cad-piping"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3ed1f9ff",
+                    "settings": {
+                        "title": "Piping",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "10845f2b",
+                    "settings": {
+                        "editor": "<ul><li><strong>Industrial &amp; Process Piping:</strong> Detailed layouts for chemical, oil, and gas systems.</li><li><strong>Piping &amp; Instrumentation (P&amp;ID):</strong> Accurate schematic diagrams showing the functional relationship between piping and components.</li><li><strong>Isometrics:</strong> Clear 3D-to-2D spool drawings for fabrication and installation.</li><li>It also includes:</li><li>Medical Gas</li><li>Liquefied Petroleum Gas (LPG) storage &amp; distribution system</li><li>Compressed Air</li><li>Piped Natural Gas (PNG) distribution system</li><li>High Speed Diesel (HSD) / Light Diesel oil (LDO) storage &amp; distribution system</li><li>Waste oil collection &amp; distribution System</li><li>Central Vacuum Cleaning System</li><li>Other process liquid and gas, fuel distribution system</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7b1235e",
+                    "settings": {
+                        "anchor": "cad-fire-fighting"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "257ac8b",
+                    "settings": {
+                        "title": "Fire Fighting &amp; Protection System",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1bc4cbe0",
+                    "settings": {
+                        "editor": "<ul><li><strong>Sprinkler Layouts:</strong> Precise placement of sprinkler heads and pipe routing.</li><li><strong>Fire Alarm Systems:</strong> Drafting for smoke detectors, heat sensors, and manual call points.</li><li><strong>Pump Room Details:</strong> Comprehensive layouts for fire pumps and storage tanks.</li><li>It also includes:</li><li>External yard hydrant system</li><li>Wet riser system</li><li>Automatic sprinkler system</li><li>High &amp; Medium velocity, Deluge water spray system</li><li>Clean Agent gas suppression system</li><li>Foam System</li><li>Water mist System</li><li>Nitrogen-injection system</li><li>Water monitors</li><li>Fire Extinguishers</li><li>Signages</li><li>Fire Detection &amp; Alarm system</li><li>Life Safety</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "5c3b13b4",
+                    "settings": {
+                        "anchor": "cad-hvac"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3a3c57bd",
+                    "settings": {
+                        "title": "HVAC (Heating, Ventilation, and Air Conditioning)",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "2c85d4",
+                    "settings": {
+                        "editor": "<ul><li><strong>Ducting Layouts:</strong> Detailed routing for supply, return, and exhaust air systems.</li><li><strong>Equipment Sizing:</strong> Drafting for AHUs, chillers, and FCUs according to heat load requirements.</li><li><strong>Sectional Views:</strong> Clear cross-sections to ensure clearance in ceiling voids.</li><li>It also includes:</li><li>HVAC Layout</li><li>Plant room Layout</li><li>HVAC Chilled water piping layout</li><li>HVAC Chilled water schematic layout</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6d1cf39e",
+                    "settings": {
+                        "anchor": "cad-phe"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1e167211",
+                    "settings": {
+                        "title": "PHE (Plumbing &amp; Health Engineering)",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3fb17d87",
+                    "settings": {
+                        "editor": "<ul><li><strong>Water Supply:</strong> Detailed drawings for cold and hot water distribution.</li><li><strong>Drainage &amp; Sewerage:</strong> Layouts for soil, waste, and vent piping (SWR).</li><li><strong>Rainwater Harvesting:</strong> Schematic designs for storm-water management.</li><li>It also includes:</li><li>Roof Drainage Layout.</li><li>Internal and External Water supply Layout.</li><li>Internal and External Sewerage system layout</li><li>Irrigation Layout</li><li>Storm water layout</li><li>Water supply and drainage Schematic Layout</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "61974def",
+                    "settings": {
+                        "anchor": "cad-electrical-elv"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "108d1885",
+                    "settings": {
+                        "title": "Electrical / ELV (Extra Low Voltage)",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "58ecd895",
+                    "settings": {
+                        "editor": "<ul><li><strong>Power &amp; Lighting:</strong> Comprehensive plans for sockets, switches, and lighting fixtures.</li><li><strong>Single Line Diagrams (SLD):</strong> Clear electrical distribution schematics.</li><li><strong>ELV Systems:</strong> Specialized drafting for CCTV, Data/Voice, PA systems, and Access Control.</li><li>Electrical also includes:</li><li>HV/LV schematic Drawing</li><li>Cable Tray</li><li>Lighting Layout</li><li>Small Power Layout</li><li>Equipment Layout</li><li>HV/LV containment and Trunking system Layout</li><li>Earthing Layout</li><li>Earthing Schematic</li><li>Lightning Protection system layout</li><li>ELV also includes:</li><li>Data &amp; Voice Layout</li><li>BMS System Layout</li><li>Raceway Layout</li><li>Security system Layout</li><li>PA system Layout</li><li>Fire Alarm system layout</li><li>Schematic Diagram (CCTV, BMS, Data voice &amp; PA system)</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "dba781a",
+                    "settings": {
+                        "anchor": "cad-architectural"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4fcdbe5c",
+                    "settings": {
+                        "title": "Architectural",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7f25d753",
+                    "settings": {
+                        "editor": "<ul><li><strong>Floor Plans &amp; Elevations:</strong> Detailed 2D blueprints for construction.</li><li><strong>Construction Documentation:</strong> Complete \"For Construction\" (IFC) drawing sets.</li><li><strong>Interior Fit-outs:</strong> Precise detailing for cabinetry, flooring, and false ceilings.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4764e03e",
+                    "settings": {
+                        "anchor": "cad-structural"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6765f682",
+                    "settings": {
+                        "title": "Structural",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1e8d1161",
+                    "settings": {
+                        "editor": "<ul><li><strong>General Arrangement (GA):</strong> Layouts for beams, columns, and foundations.</li><li><strong>Reinforcement Detailing:</strong> Accurate rebar schedules and RC detailing.</li><li><strong>Steel Fabrication:</strong> Detailed shop drawings for steel structures and connections.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "7d2ca6ef",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "72",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "bim-modeling",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "background_background": "classic",
+                "background_color": "#f8f9fb",
+                "_element_id": "bim-modeling",
+                "css_id": "bim-modeling",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "44",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "1409eaff",
+                    "settings": {
+                        "anchor": "bim-modeling"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4bfd6357",
+                    "settings": {
+                        "title": "BIM Modeling Services",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "d5c9538",
+                    "settings": {
+                        "anchor": "bim-piping"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6f6744eb",
+                    "settings": {
+                        "title": "Piping",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7687ec5",
+                    "settings": {
+                        "editor": "<ul><li><strong>Process &amp; Industrial:</strong> 3D modeling for detailed layouts for chemical, oil, and gas systems.</li><li><strong>Spool Drawings:</strong> Automated extraction of spool sheets for off-site pre-fabrication.</li><li><strong>Support Modeling:</strong> Accurate placement of hangers and supports according to thermal expansion and stress analysis.</li><li>It also Includes:</li><li>Medical Gas</li><li>Liquefied Petroleum Gas (LPG) storage &amp; distribution system</li><li>Compressed Air</li><li>Piped Natural Gas (PNG) distribution system</li><li>High Speed Diesel (HSD) / Light Diesel oil (LDO) storage &amp; distribution system</li><li>Waste oil collection &amp; distribution System</li><li>Central Vacuum Cleaning System</li><li>Other process liquid and gas, fuel distribution system</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "684eedfc",
+                    "settings": {
+                        "anchor": "bim-fire-fighting"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "2f830ec6",
+                    "settings": {
+                        "title": "Fire Fighting &amp; Protection System",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1a381de1",
+                    "settings": {
+                        "editor": "<ul><li><strong>Wet &amp; Dry Systems:</strong> Full 3D routing of sprinkler networks, hydrants, and hose reels.</li><li><strong>Hydraulic Coordination:</strong> Modeling pump rooms with all valves and sensors to ensure maintenance access.</li><li><strong>Safety Compliance:</strong> Ensuring all head placements meet NFPA or local fire codes through spatial validation.</li><li>It also Includes</li><li>External yard hydrant system</li><li>Wet riser system</li><li>Automatic sprinkler system</li><li>High &amp; Medium velocity, Deluge water spray system</li><li>Clean Agent gas suppression system</li><li>Foam System</li><li>Water mist System</li><li>Nitrogen-injection system</li><li>Water monitors</li><li>Fire Extinguishers</li><li>Signages</li><li>Fire Detection &amp; Alarm system</li><li>Life Safety</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "539f7931",
+                    "settings": {
+                        "anchor": "bim-hvac"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4e879a31",
+                    "settings": {
+                        "title": "HVAC",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3362bc3",
+                    "settings": {
+                        "editor": "<ul><li><strong>Ductwork Modeling:</strong> High-detail 3D routing for supply, return, and exhaust air including all dampers and diffusers.</li><li><strong>Mechanical Rooms:</strong> 3D layouts for Chillers, AHUs, and Cooling Towers with required service clearances.</li><li><strong>Insulation &amp; Lining:</strong> Visualizing insulation thickness to ensure no \"soft clashes\" occur in tight ceiling spaces.</li><li>It also Includes:</li><li>Ducts</li><li>Chilled Water Piping</li><li>Mechanical Equipments</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "2ea81aef",
+                    "settings": {
+                        "anchor": "bim-phe"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "653f40b0",
+                    "settings": {
+                        "title": "PHE / Plumbing &amp; Sanitary",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "13353c3c",
+                    "settings": {
+                        "editor": "<ul><li><strong>Gravity &amp; Pressure Systems:</strong> Accurate slope modeling for soil and waste pipes to ensure proper flow.</li><li><strong>Water Distribution:</strong> 3D layouts for domestic hot and cold water, including filtration and booster systems.</li><li><strong>Modular Toilets:</strong> Standardized 3D kits for rapid bathroom assembly and piping connection.</li><li>It also Includes:</li><li>Water Supply</li><li>Sanitary Sewer System</li><li>Stormwater</li><li>Treatment Plants</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "250941f9",
+                    "settings": {
+                        "anchor": "bim-electrical-elv"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "64c43b19",
+                    "settings": {
+                        "title": "Electrical / ELV",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "784ae2a6",
+                    "settings": {
+                        "editor": "<ul><li><strong>Containment Modeling:</strong> 3D routing of cable trays, ladders, and trunking to avoid structural conflicts.</li><li><strong>Equipment Placement:</strong> Precise location of panels, transformers, and switchgear with clearance zones.</li><li><strong>ELV Systems:</strong> Modeling for security (CCTV), data, and fire alarm conduits to ensure a tidy, organized installation.</li><li>It also includes:</li><li>Cable Tray</li><li>Lighting &amp; Power Distribution</li><li>Electrical room</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "5ca1101c",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "72",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "deputation",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "_element_id": "deputation",
+                "css_id": "deputation",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "44",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "6f599a17",
+                    "settings": {
+                        "anchor": "deputation"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "77eb965f",
+                    "settings": {
+                        "title": "Deputation Services",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "61cc0eea",
+                    "settings": {
+                        "editor": "<p>We specialize in providing skilled manpower deputation services for BIM Modellers, CAD Draughtsmen, and Design professionals. Our expertise covers recruitment, selection, and deputation for both local and international projects.</p>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "38deff1b",
+                    "settings": {
+                        "title": "Key services include:",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7669f564",
+                    "settings": {
+                        "editor": "<ol><li>Talent pipelining of qualified BIM Modellers with expertise in Revit, Navisworks, and other BIM software.</li><li>Providing experienced CAD Draughtsmen skilled in detailed drawings, AutoCAD and related drafting software.</li><li>Deploying proficient Designers adept in MEP design, architectural and structural</li></ol>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1a72068e",
+                    "settings": {
+                        "editor": "<p>We facilitate deputations locally within India as well as abroad, ensuring that our clients receive competent and reliable manpower to meet their project demands. Our comprehensive screening and assessment process guarantees that candidates match your technical and professional requirements. Partner with us to streamline your workforce outsourcing for BIM and CAD projects and gain access to top talent for temporary or long-term deputations.</p>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "1a394370",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "72",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "accounting",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "background_background": "classic",
+                "background_color": "#f8f9fb",
+                "_element_id": "accounting",
+                "css_id": "accounting",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "44",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "2e4b7fe5",
+                    "settings": {
+                        "anchor": "accounting"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "5ce62c74",
+                    "settings": {
+                        "title": "Accounting &amp; Taxation Services",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "71ac0e11",
+                    "settings": {
+                        "image": {
+                            "url": "http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Gemini_Generated_Image_8979pb8979pb8979-scaled.png",
+                            "id": "",
+                            "alt": "Accounting & Taxation",
+                            "source": "url",
+                            "size": ""
+                        },
+                        "image_size": "full",
+                        "align": "center",
+                        "image_object_fit": "contain",
+                        "custom_css": "selector img { width: 100% !important; height: auto !important; max-height: none !important; object-fit: contain !important; display: block; }"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6acfdaaf",
+                    "settings": {
+                        "title": "Bookkeeping &amp; Accounting Services",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1330147f",
+                    "settings": {
+                        "editor": "<ul><li><strong>Full-Charge Bookkeeping:</strong> Comprehensive management of your business accounts.</li><li><strong>General Ledger &amp; Financial Statements:</strong> Preparation and maintenance of ledgers and statements for accurate financial tracking.</li><li><strong>Accounting System Setup:</strong> Efficient implementation for new businesses.</li><li><strong>Regular Financial Reporting:</strong> Monthly, quarterly, and annual statements.</li><li><strong>Accounts Finalization:</strong> Preparation and finalization from incomplete records.</li><li><strong>Account Reconciliation:</strong> Detailed monthly, quarterly, and annual bank reconciliations.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "c80daec",
+                    "settings": {
+                        "title": "Financial Reporting",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6def05",
+                    "settings": {
+                        "editor": "<ul><li><strong>Annual Financial Statements:</strong> Balance Sheet, Income Statement, Owner Equity Reports, and Cash Flows.</li><li><strong>Sub-Ledgers and Journals:</strong> Maintenance and periodic updates.</li><li><strong>Audit-Ready Schedules:</strong> Preparation of statements and schedules for statutory audit.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "697ea819",
+                    "settings": {
+                        "title": "Tax Planning &amp; Returns",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "33a99fb2",
+                    "settings": {
+                        "editor": "<ul><li><strong>Tax Planning:</strong> Minimize liability and maximize deductions through sound investment strategies.</li><li><strong>Direct Tax Filing:</strong> Income tax filing for individuals, proprietorships, partnerships, and companies. All account statements and Saral copies provided post-filing.</li><li><strong>Indirect Tax (GST):</strong> Complete GST compliance - timely data verification, filing (GSTR 1, 3B, 2A, 2B), and immediate return delivery.</li><li><strong>Return Preparation:</strong> Income tax returns prepared and filed with complete supporting documentation.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "29c1ff81",
+                    "settings": {
+                        "title": "Financial Accounting for Loan Processing",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3470908d",
+                    "settings": {
+                        "editor": "<ul><li><strong>CMA &amp; Projections:</strong> Preparation with multi-year forecasts.</li><li><strong>Bank Documentation:</strong> Request letters, forms, and submissions for banks/NBFCs.</li><li><strong>Stock &amp; Debtor Statements:</strong> Month-on-month and quarter/half-yearly FFR compliance.</li><li><strong>Bank Renewal Support:</strong> Timely reminders and renewal requests.</li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4377275a",
+                    "settings": {
+                        "title": "Other Related Registrations &amp; Services",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 21,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.3500000000000001,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.20000000000000001,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 19,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "41812f50",
+                    "settings": {
+                        "editor": "<ul><li><strong>Company Incorporations:</strong> Fast-track business setup processes.</li><li><strong>MSME Registration:</strong> For micro, small, and medium enterprises.</li><li><strong>GST &amp; TAN Registration:</strong> Seamless, guided process.</li><li><strong>PAN Card Assistance:</strong> End-to-end application support.</li><li><strong>Digital Signature (DSC) Registration.</strong></li></ul>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "5ada186e",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "16",
+                    "row": "16",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 16
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "72",
+                    "right": "22",
+                    "bottom": "80",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "_css_id": "mep-enquiry",
+                "custom_css": "selector { scroll-margin-top: 110px; }",
+                "_element_id": "mep-enquiry",
+                "css_id": "mep-enquiry",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "64",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "52",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "299192b5",
+                    "settings": {
+                        "anchor": "mep-enquiry"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "menu-anchor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4ee821c5",
+                    "settings": {
+                        "title": "MEP Drawing Enquiry",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#20293a",
+                        "title_hover_color": "#1e3a8a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": -0.40000000000000002,
+                            "sizes": []
+                        },
+                        "custom_css": "selector .elementor-heading-title { margin: 0; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 29,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "665406b2",
+                    "settings": {
+                        "editor": "<p>MEP Drawing Requirement — send the discipline, drawing requirement and any supporting files.</p>",
+                        "align": "left",
+                        "text_color": "#475467",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.7,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic",
+                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }",
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3ecd9f80",
+                    "settings": {
+                        "form_name": "MEP Drawing Enquiry",
+                        "form_fields": [
+                            {
+                                "custom_id": "name",
+                                "field_type": "text",
+                                "field_label": "Name",
+                                "required": "true",
+                                "width": "50",
+                                "_id": "00d450b"
+                            },
+                            {
+                                "custom_id": "email",
+                                "field_type": "email",
+                                "field_label": "Email",
+                                "required": "true",
+                                "width": "50",
+                                "_id": "0972c12"
+                            },
+                            {
+                                "custom_id": "phone",
+                                "field_type": "tel",
+                                "field_label": "Phone",
+                                "required": "true",
+                                "width": "50",
+                                "_id": "71a1360"
+                            },
+                            {
+                                "custom_id": "company",
+                                "field_type": "text",
+                                "field_label": "Company",
+                                "width": "50",
+                                "_id": "790e909"
+                            },
+                            {
+                                "custom_id": "discipline",
+                                "field_type": "select",
+                                "field_label": "Discipline",
+                                "required": "true",
+                                "field_options": "Piping\nHVAC\nFire\nPHE\nElectrical/ELV\nArchitectural/Structural",
+                                "width": "50",
+                                "_id": "92bd430"
+                            },
+                            {
+                                "custom_id": "drawing_requirement",
+                                "field_type": "text",
+                                "field_label": "Drawing Requirement",
+                                "required": "true",
+                                "width": "50",
+                                "_id": "096d5cd"
+                            },
+                            {
+                                "custom_id": "message",
+                                "field_type": "textarea",
+                                "field_label": "Message",
+                                "required": "true",
+                                "width": "100",
+                                "_id": "241d1a8"
+                            },
+                            {
+                                "custom_id": "files",
+                                "field_type": "upload",
+                                "field_label": "File Upload",
+                                "width": "100",
+                                "_id": "ed7d675"
+                            }
+                        ],
+                        "submit_button_text": "Send Enquiry",
+                        "button_text": "Send Enquiry",
+                        "submit_actions": [
+                            "email"
+                        ],
+                        "button_background_color": "#3A5BCC",
+                        "button_text_color": "#FFFFFF",
+                        "button_background_hover_color": "#1e3a8a",
+                        "button_border_radius": {
+                            "unit": "px",
+                            "top": "4",
+                            "right": "4",
+                            "bottom": "4",
+                            "left": "4",
+                            "isLinked": true
+                        },
+                        "button_text_padding": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "24",
+                            "bottom": "12",
+                            "left": "24",
+                            "isLinked": false
+                        },
+                        "field_background_color": "#FFFFFF",
+                        "field_border_color": "#d5dbe6",
+                        "field_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "field_border_radius": {
+                            "unit": "px",
+                            "top": "4",
+                            "right": "4",
+                            "bottom": "4",
+                            "left": "4",
+                            "isLinked": true
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "typography_font_style": "italic"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "form",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "elementor_header_footer",
+        "hide_title": "yes",
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+    },
+    "version": "0.4",
+    "title": "Services",
+    "type": "wp-page"
+}

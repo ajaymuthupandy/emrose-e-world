@@ -1,0 +1,2382 @@
+{
+  "title": "Projects",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "3cc1b3d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "4f99848",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "OUR PROJECT PORTFOLIO",
+            "header_size": "h1",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 57,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "df00f73",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p><strong>SULURPET</strong></p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "eb0e787",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "d95bb2b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "980ca0d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture4.jpg",
+                      "id": "",
+                      "alt": "Fire fighting and fire production systems",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "8d2d517",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire fighting and fire production systems</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "5126ef8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "566ae0b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture5.jpg",
+                      "id": "",
+                      "alt": "Fire fighting and fire production systems",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "007010d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire fighting and fire production systems</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "09d5195",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "de639c7",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture3.jpg",
+                      "id": "",
+                      "alt": "Fire main pipeline from pump room to factory above ground level",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "dcba29b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire main pipeline from pump room to factory above ground level</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "828e7f1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "9bf3ce7",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture2.jpg",
+                      "id": "",
+                      "alt": "Fire main pipeline from pump room to factory under ground level",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "d74f67a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire main pipeline from pump room to factory under ground level</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cf3f6aa",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "8737631",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "ed7c641",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture7-1.jpg",
+                      "id": "",
+                      "alt": "Fire fighting Sprinker Pipelines",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "9644c85",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire fighting Sprinker Pipelines</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "893f9bf",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "5d6eb29",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture6-1.jpg",
+                      "id": "",
+                      "alt": "Fire fighting Sprinker Pipelines",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "ab12972",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire fighting Sprinker Pipelines</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "4a7d595",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "be3cc6b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture1-1.jpg",
+                      "id": "",
+                      "alt": "Fire Main Pipeline",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "6018671",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Fire Main Pipeline</p>",
+                    "align": "center",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2775568",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "rgba(128, 122, 122, 0.125)"
+      },
+      "elements": [
+        {
+          "id": "33d72aa",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "MUMBAI",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "e40a3b0",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p><strong>Pump Room Project</strong></p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "b59eb13",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "5441ac8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "3b34956",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture11.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "e177c7b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0267183",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture10.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b286839",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0a37b0e",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture18.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "1998cfc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "5fec6f3",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture12.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "a32fb1f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "4c6130d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture14.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "e228d18",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "658cb76",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture9.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "da2d3ef",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "095054b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture13.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8057ee4",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0ff8ea5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture17.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "de3066d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "68a89c1",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture15.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "a48108e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "3be1b80",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture16.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "f9d43dc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "56bfe25",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture8.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "0a83f53",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "d38e0a2",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture19.jpg",
+                      "id": "",
+                      "alt": "Pump room project, Mumbai",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e723ce4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "a7995df",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "MYLAPORE",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "46b07e5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "5ae27ad",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "4e7f6e1",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture22.jpg",
+                      "id": "",
+                      "alt": "Mylapore project drawing",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "3ca958f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "78574db",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture21.jpg",
+                      "id": "",
+                      "alt": "Mylapore project drawing",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90f150b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "rgba(128, 122, 122, 0.125)"
+      },
+      "elements": [
+        {
+          "id": "6478342",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "T NAGAR",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "3a9ab2e",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "0501413",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "ad65627",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "2D &amp; 3D Achitecture &amp; MEP - Eagle View",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 33,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "4d423fd",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture23-1.jpg",
+                      "id": "",
+                      "alt": "2D and 3D architecture and MEP eagle view",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "f69a0e2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "9d30588",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "2D &amp; 3D Achitecture &amp; MEP - Front View",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 33,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "f23132b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture25.jpg",
+                      "id": "",
+                      "alt": "2D and 3D architecture and MEP front view",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df08072",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "e46cec7",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "FINALIZED TECHNICAL MEP DRAWINGS &amp; RENDERED MODEL VIEWS",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "a740a42",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "c3b3ec8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "648120f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture26-1.png",
+                      "id": "",
+                      "alt": "Finalized technical MEP drawing",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "03bd03b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "aed36de",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture27.png",
+                      "id": "",
+                      "alt": "Rendered model view",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "5a0c946",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "5d2236a",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture28.png",
+                      "id": "",
+                      "alt": "Finalized technical MEP drawing",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "da34f65",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "bf31728",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Picture29.png",
+                      "id": "",
+                      "alt": "Rendered model view",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

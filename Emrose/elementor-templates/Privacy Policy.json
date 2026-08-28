@@ -1,0 +1,124 @@
+{
+  "title": "Privacy Policy",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "4df52eb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "22",
+          "bottom": "64",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#f3f4f6"
+      },
+      "elements": [
+        {
+          "id": "338c7a3",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Privacy Policy",
+            "header_size": "h1",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 57,
+              "sizes": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "9084abd",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "00a14cc",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p>This Privacy Policy describes how Emrose E-World collects, uses, and shares personal information of users of our website, [Insert Website Address Here]. This policy applies to all visitors and users of our website.</p>\n                <p>By using our website, you agree to the collection and use of information in accordance with this policy.</p>\n\n                <h2>1. Information We Collect</h2>\n                <p>We collect several types of information from and about users of our website, including:</p>\n                <ul>\n                    <li><strong>Personal Information:</strong> This includes information that can be used to identify you, such as your name, email address, phone number, and postal address. We collect this information when you voluntarily provide it to us, such as when you fill out a contact form, subscribe to our newsletter, or request a service.</li>\n                    <li><strong>Non-Personal Information:</strong> This includes information that does not directly identify you. This may include your IP address, browser type, operating system, referring URLs, and information about your usage of our website. We collect this information automatically through cookies and other tracking technologies.</li>\n                </ul>\n\n                <h2>2. How We Collect Information</h2>\n                <p>We use the following methods to collect information:</p>\n                <ul>\n                    <li><strong>Directly from You:</strong> We collect information directly from you when you provide it to us, such as when you fill out a form or contact us via email or phone.</li>\n                    <li><strong>Automatically:</strong> We use cookies, web beacons, and other tracking technologies to collect information about your browsing activity on our website.</li>\n                </ul>\n\n                <h2>3. Use of Information</h2>\n                <p>We use the information we collect for the following purposes:</p>\n                <ul>\n                    <li><strong>To Provide and Improve Our Services:</strong> We use your information to provide the BIM engineering and accounting solutions you request, and to improve the quality and functionality of our services.</li>\n                    <li><strong>To Communicate with You:</strong> We use your information to respond to your inquiries, provide customer support, and send you updates and promotional materials.</li>\n                    <li><strong>To Personalize Your Experience:</strong> We use your information to personalize your experience on our website, such as by showing you content that is relevant to your interests.</li>\n                    <li><strong>To Analyze Website Usage:</strong> We use your information to analyze how our website is used, to identify trends, and to improve our website&rsquo;s performance.</li>\n                    <li><strong>For Legal Compliance:</strong> We may use your information to comply with applicable laws and regulations.</li>\n                </ul>\n\n                <h2>4. Sharing of Information</h2>\n                <p>We may share your information with the following categories of recipients:</p>\n                <ul>\n                    <li><strong>Service Providers:</strong> We may share your information with third-party service providers who help us operate our website, provide our services, or conduct our business. These service providers are contractually obligated to protect your information and use it only for the purposes for which we disclose it to them.</li>\n                    <li><strong>Business Partners:</strong> We may share your information with our business partners to offer you products or services that may be of interest to you.</li>\n                    <li><strong>Legal Authorities:</strong> We may disclose your information to legal authorities if required to do so by law or in response to a valid legal request.</li>\n                    <li><strong>Affiliates:</strong> We may share your information with our affiliates for internal business purposes.</li>\n                </ul>\n\n                <h2>5. Cookies and Tracking Technologies</h2>\n                <p>We use cookies and other tracking technologies to collect information about your browsing activity on our website. Cookies are small text files that are stored on your computer or mobile device when you visit a website. We use cookies to remember your preferences, track your browsing activity, and personalize your experience.</p>\n                <p>You can control cookies through your browser settings. Most browsers allow you to block or delete cookies. However, please note that if you block or delete cookies, some features of our website may not function properly.</p>\n\n                <h2>6. Data Security</h2>\n                <p>We take reasonable measures to protect your personal information from unauthorized access, use, or disclosure. These measures include:</p>\n                <ul>\n                    <li><strong>Encryption:</strong> We use encryption to protect your personal information when it is transmitted over the internet.</li>\n                    <li><strong>Firewalls:</strong> We use firewalls to protect our servers from unauthorized access.</li>\n                    <li><strong>Access Controls:</strong> We restrict access to your personal information to authorized personnel only.</li>\n                </ul>\n                <p>However, no method of transmission over the internet or method of electronic storage is 100% secure. Therefore, we cannot guarantee the absolute security of your personal information.</p>\n\n                <h2>7. Data Retention</h2>\n                <p>We retain your personal information for as long as necessary to fulfill the purposes for which it was collected, or as required by law.</p>\n\n                <h2>8. Your Rights</h2>\n                <p>You have the following rights with respect to your personal information:</p>\n                <ul>\n                    <li><strong>Access:</strong> You have the right to access the personal information we hold about you.</li>\n                    <li><strong>Correction:</strong> You have the right to request that we correct any inaccurate or incomplete personal information we hold about you.</li>\n                    <li><strong>Deletion:</strong> You have the right to request that we delete your personal information.</li>\n                    <li><strong>Objection:</strong> You have the right to object to the processing of your personal information.</li>\n                    <li><strong>Restriction:</strong> You have the right to request that we restrict the processing of your personal information.</li>\n                    <li><strong>Portability:</strong> You have the right to receive your personal information in a structured, commonly used, and machine-readable format and to transmit it to another controller.</li>\n                </ul>\n                <p>To exercise these rights, please contact us at [Insert Email Address Here].</p>\n\n                <h2>9. Children&rsquo;s Privacy</h2>\n                <p>Our website is not intended for children under the age of 13, and we do not knowingly collect personal information from children under the age of 13. If you are a parent or guardian and believe that your child has provided us with personal information, please contact us at [Insert Email Address Here]. If we become aware that we have collected personal information from a child under the age of 13, we will take steps to delete the information as soon as possible.</p>\n\n                <h2>10. Changes to This Privacy Policy</h2>\n                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.</p>\n\n                <h2>11. Contact Information</h2>\n                <p>If you have any questions about this Privacy Policy, please contact us at:</p>\n                <p>\n                    Emrose E-World<br>\n                    [Insert Address Here]<br>\n                    [Insert Email Address Here]<br>\n                    [Insert Phone Number Here]\n                </p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 28,
+              "sizes": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

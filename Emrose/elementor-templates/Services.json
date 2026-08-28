@@ -1,0 +1,3609 @@
+{
+  "title": "Services",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "ddb62d7",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "3593814",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "BIM Consulting Services",
+            "header_size": "h1",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 57,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "f376bd6",
+          "elType": "widget",
+          "widgetType": "icon-list",
+          "elements": [],
+          "settings": {
+            "icon_list": [
+              {
+                "_id": "cd97437",
+                "text": "Our BIM consulting accelerates project timelines through streamlined planning processes.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "bf7abac",
+                "text": "We foster seamless collaboration among all stakeholders, ensuring project coherence.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "e5c7d89",
+                "text": "Our dedicated support team provides ongoing assistance for technical and strategic challenges.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "2a4afba",
+                "text": "We offer adaptable solutions to meet evolving project requirements efficiently.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "b8f1da0",
+                "text": "With our tailored expertise, we optimize outcomes, delivering precision and value at every stage.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              }
+            ],
+            "icon_color": "#3A5BCC",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "icon_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "2e90167",
+          "elType": "widget",
+          "widgetType": "image",
+          "elements": [],
+          "settings": {
+            "image": {
+              "url": "https://emrose-clone.vercel.app/assets/img/Why-BIM-and-VDC-Are-Essential-for-Subcontractors-in-Large-Scale-MEP-Projects-1170x646.jpg.webp",
+              "id": "",
+              "alt": "BIM and VDC coordination for large-scale MEP projects",
+              "source": "url",
+              "size": ""
+            },
+            "image_size": "full",
+            "align": "center",
+            "image_border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "5652568",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "b35563a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Precision CAD Drafting Services for Diverse Engineering Needs",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "3e8ff96",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "8e8a44d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "b67cf74",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "1ac5a35",
+                        "text": "Enhanced drafting accuracy minimizes errors and ensures compliance with engineering standards.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "bec466c",
+                        "text": "Rapid project completion reduces delays, saving valuable time and resources.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "1d8f719",
+                        "text": "Applicable across various engineering disciplines, offering tailored solutions for each domain.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "0695a41",
+                        "text": "Cost-effective services provide high-quality results within budget constraints.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "470f615",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "3a89ef0",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "row",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "flex_wrap": "wrap",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "efa87bb",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "boxed_width": {
+                          "unit": "px",
+                          "size": 1280,
+                          "sizes": []
+                        },
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "column": "0",
+                          "row": "0",
+                          "unit": "px",
+                          "isLinked": true,
+                          "size": 0
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "width": {
+                          "unit": "%",
+                          "size": 48,
+                          "sizes": []
+                        },
+                        "background_background": "classic",
+                        "background_color": "#FFFFFF",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": true
+                        },
+                        "border_color": "#e8edf5",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "overflow": "hidden"
+                      },
+                      "elements": [
+                        {
+                          "id": "df61e38",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "elements": [],
+                          "settings": {
+                            "image": {
+                              "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_skbawbrlz.webp",
+                              "id": "",
+                              "alt": "Structural Integrity in Detail",
+                              "source": "url",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "image_border_radius": {
+                              "unit": "px",
+                              "top": "0",
+                              "right": "0",
+                              "bottom": "0",
+                              "left": "0",
+                              "isLinked": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "ea23bfb",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "boxed_width": {
+                              "unit": "px",
+                              "size": 1280,
+                              "sizes": []
+                            },
+                            "flex_direction": "column",
+                            "flex_gap": {
+                              "column": "16",
+                              "row": "16",
+                              "unit": "px",
+                              "isLinked": true,
+                              "size": 16
+                            },
+                            "padding": {
+                              "unit": "px",
+                              "top": "16",
+                              "right": "16",
+                              "bottom": "20",
+                              "left": "16",
+                              "isLinked": false
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "05e1601",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "elements": [],
+                              "settings": {
+                                "title": "Structural Integrity in Detail",
+                                "header_size": "h5",
+                                "align": "left",
+                                "title_color": "#000000",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_weight": "700",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 20,
+                                  "sizes": []
+                                },
+                                "typography_line_height": {
+                                  "unit": "px",
+                                  "size": 24,
+                                  "sizes": []
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "345abcb",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "boxed_width": {
+                          "unit": "px",
+                          "size": 1280,
+                          "sizes": []
+                        },
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "column": "0",
+                          "row": "0",
+                          "unit": "px",
+                          "isLinked": true,
+                          "size": 0
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "width": {
+                          "unit": "%",
+                          "size": 48,
+                          "sizes": []
+                        },
+                        "background_background": "classic",
+                        "background_color": "#FFFFFF",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": true
+                        },
+                        "border_color": "#e8edf5",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "overflow": "hidden"
+                      },
+                      "elements": [
+                        {
+                          "id": "93bd0ba",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "elements": [],
+                          "settings": {
+                            "image": {
+                              "url": "https://emrose-clone.vercel.app/assets/img/arch.webp",
+                              "id": "",
+                              "alt": "Architectural Drafting Excellence",
+                              "source": "url",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "align": "center",
+                            "image_border_radius": {
+                              "unit": "px",
+                              "top": "0",
+                              "right": "0",
+                              "bottom": "0",
+                              "left": "0",
+                              "isLinked": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "5d2a97c",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "boxed_width": {
+                              "unit": "px",
+                              "size": 1280,
+                              "sizes": []
+                            },
+                            "flex_direction": "column",
+                            "flex_gap": {
+                              "column": "16",
+                              "row": "16",
+                              "unit": "px",
+                              "isLinked": true,
+                              "size": 16
+                            },
+                            "padding": {
+                              "unit": "px",
+                              "top": "16",
+                              "right": "16",
+                              "bottom": "20",
+                              "left": "16",
+                              "isLinked": false
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "ed9bafe",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "elements": [],
+                              "settings": {
+                                "title": "Architectural Drafting Excellence",
+                                "header_size": "h5",
+                                "align": "left",
+                                "title_color": "#000000",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_weight": "700",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 20,
+                                  "sizes": []
+                                },
+                                "typography_line_height": {
+                                  "unit": "px",
+                                  "size": 24,
+                                  "sizes": []
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2176394",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "557ffa0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "a97a992",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "aa9bce7",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/Ventilation-Systems-1536x864.jpg.webp",
+                      "id": "",
+                      "alt": "Ventilation and piping systems",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b729589",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "1be2ede",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "Piping",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "7c68780",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>We specialize in CAD drafting for diverse piping systems, including medical gas, LPG, PNG, diesel, vacuum, and fuel distribution. Our detailed layouts ensure efficient and safe operations.</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "bde3c4d",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "937b9da",
+                        "text": "Medical Gas",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "d1f2197",
+                        "text": "Liquefied Petroleum Gas (LPG) storage & distribution system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "61263df",
+                        "text": "Piped Natural Gas (PNG) distribution system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "ad4001e",
+                        "text": "High Speed Diesel (HSD) / Light Diesel oil (LDO) storage & distribution system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "eb73514",
+                        "text": "Waste oil collection & distribution System",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "dcff79e",
+                        "text": "Central Vacuum Cleaning System",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "a13c8a0",
+                        "text": "Other process liquid and gas, fuel distribution system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b513c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "22",
+          "bottom": "40",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "642d3e2",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "1d5505c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "39b5884",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/header-pipes-valve-zone-and-fire-alarm-control-system-at-industrial-plants.webp",
+                      "id": "",
+                      "alt": "Fire Fighting &amp; Protection System",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "333cc8d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "102b1af",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Fire Fighting &amp; Protection System",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "96127e0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "679b774",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/ductwork-info.webp",
+                      "id": "",
+                      "alt": "HVAC Solutions",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "7175db2",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "51bbb25",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "HVAC Solutions",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "9742929",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "ee7927c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/ElectricalELV-scaled-1.jpeg",
+                      "id": "",
+                      "alt": "Electrical / ELV",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "720b403",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "e469cda",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Electrical / ELV",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a461cfc",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "acf8ae7",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "2623a1f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "16bf6d7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "Fire Fighting &amp; Protection System",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "b044e9c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>We provide complete Fire Fighting Drafting and Design solutions compliant with national and international safety codes.</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "6f9af56",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "b8a3424",
+                        "text": "External yard hydrant",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "740216a",
+                        "text": "PHE",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "8eae47f",
+                        "text": "Wet riser system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "b213278",
+                        "text": "Automatic sprinkler system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "c357355",
+                        "text": "High & Medium velocity, Deluge water spray system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "948e298",
+                        "text": "Clean Agent gas suppression system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "dce9ce2",
+                        "text": "Foam System",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "4f45d50",
+                        "text": "Water mist System",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "19f09e5",
+                        "text": "Nitrogen-injection system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "6516ee6",
+                        "text": "Water monitors",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "a4c268b",
+                        "text": "Fire Extinguishers",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "265dd0a",
+                        "text": "Signages",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "4d63059",
+                        "text": "Fire Detection & Alarm system",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "36a15db",
+                        "text": "Life Safety",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "7e45fa2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "59d45c6",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/header-pipes-valve-zone-and-fire-alarm-control-system-at-industrial-plants.webp",
+                      "id": "",
+                      "alt": "Fire alarm control system at an industrial plant",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9ae35b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "e08e983",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Integrated MEP BIM Services for Streamlined Coordination and Design Integrity",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "0a0be4f",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "d96c575",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "957332c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_SKBJDDHR9.webp",
+                      "id": "",
+                      "alt": "Piping",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "d4867c9",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "67d4a81",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Piping",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ac79126",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "f122b7d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_suviwwpz0.webp",
+                      "id": "",
+                      "alt": "Detailed Fabrication Drawings",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "30b24be",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "df79ecd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Detailed Fabrication Drawings",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "30aea13",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "4bbbd15",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_sb2ktkzf0.webp",
+                      "id": "",
+                      "alt": "Energy-Efficient Design Support",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "af17258",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "cfb9c79",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Energy-Efficient Design Support",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "de74458",
+          "elType": "widget",
+          "widgetType": "image",
+          "elements": [],
+          "settings": {
+            "image": {
+              "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_sixh7yo9n.webp",
+              "id": "",
+              "alt": "Integrated MEP BIM coordination model",
+              "source": "url",
+              "size": ""
+            },
+            "image_size": "full",
+            "align": "center",
+            "image_border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ea7b7f8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "6efa77e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Manpower Consultancy",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "ac2f1c5",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p>We specialize in providing skilled manpower consultancy services for BIM Modellers, CAD Draughtsmen, and Design professionals. Our expertise covers recruitment, selection, and deputation for both local and international projects.</p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "5d179c1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "986375a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "b73e25f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "Key services include:",
+                    "header_size": "h6",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "44e434c",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "6decc28",
+                        "text": "Talent pipelining of qualified BIM Modellers with expertise in Revit, Navisworks, and other BIM software.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "34361a2",
+                        "text": "Providing experienced CAD Draughtsmen skilled in detailed drawings, AutoCAD, and related drafting software.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "6351c25",
+                        "text": "Deploying proficient Designers adept in architectural, structural, and MEP design.",
+                        "selected_icon": {
+                          "value": "fas fa-check",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ae402cc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "77f5023",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>We facilitate deputations locally within India as well as abroad, ensuring that our clients receive competent and reliable manpower to meet their project demands. Our comprehensive screening and assessment process guarantees that candidates match your technical and professional requirements. Partner with us to streamline your workforce outsourcing for BIM and CAD projects and gain access to top talent for temporary or long-term deputations.</p><p>Arighni E-World — At Emrose E-World, we leverage Arighni E-World&rsquo;s advanced BIM engineering to provide reliable solutions.</p><p>Our services ensure projects are completed efficiently, within budget, and to the highest standards. Partner with us to experience the future.</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a04a29",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "2b3536f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Comprehensive Accounting and Taxation Services for Your Engineering Needs",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "64314b8",
+          "elType": "widget",
+          "widgetType": "icon-list",
+          "elements": [],
+          "settings": {
+            "icon_list": [
+              {
+                "_id": "f0dec58",
+                "text": "Emrose E-World provides end-to-end bookkeeping and accounting solutions tailored for individuals, startups, and established engineering businesses.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "1c59498",
+                "text": "Our services include general ledger management, reconciliation, and financial statement preparation, ensuring every record aligns with statutory requirements and audit standards.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "49070c4",
+                "text": "With timely reporting, you’ll always have a clear view of your financial health and compliance.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              }
+            ],
+            "icon_color": "#3A5BCC",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "icon_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "53717c2",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "630f3fb",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "56e8b30",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_syqsrazs4.webp",
+                      "id": "",
+                      "alt": "Bookkeeping &amp; Accounting Services",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "5ba8275",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5c49c2a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Bookkeeping &amp; Accounting Services",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "77a1971",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "0ab9996",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_suymzd6mm.webp",
+                      "id": "",
+                      "alt": "Financial Reporting",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "cb93139",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "2958dc7",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Financial Reporting",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d5823b8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "f81cfb5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/image_1.webp",
+                      "id": "",
+                      "alt": "Tax Planning &amp; Returns",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "58e23e2",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "12cbbbe",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Tax Planning &amp; Returns",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "3361c17",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "overflow": "hidden"
+              },
+              "elements": [
+                {
+                  "id": "930e028",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/image_3.webp",
+                      "id": "",
+                      "alt": "Financial Accounting for Loan Processing",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "530416e",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "boxed_width": {
+                      "unit": "px",
+                      "size": 1280,
+                      "sizes": []
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "unit": "px",
+                      "isLinked": true,
+                      "size": 16
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "c9f99fd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "elements": [],
+                      "settings": {
+                        "title": "Financial Accounting for Loan Processing",
+                        "header_size": "h5",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e20f8b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "7668759",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Other Registrations &amp; Services",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "b82a4b3",
+          "elType": "widget",
+          "widgetType": "icon-list",
+          "elements": [],
+          "settings": {
+            "icon_list": [
+              {
+                "_id": "23e6236",
+                "text": "<strong>Company Incorporations:</strong> Fast-track business setup processes.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "8164ce7",
+                "text": "<strong>MSME Registration:</strong> For micro, small, and medium enterprises.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "ffc8372",
+                "text": "<strong>GST &amp; TAN Registration:</strong> Seamless, guided process.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "8017199",
+                "text": "<strong>PAN Card Assistance:</strong> End-to-end application support.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              },
+              {
+                "_id": "d53c660",
+                "text": "<strong>Tax Issue Support:</strong> Expert representation and dispute support.",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                }
+              }
+            ],
+            "icon_color": "#3A5BCC",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "icon_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "e1acf31",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "2241ae9",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "64967ce",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "98e3500",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "Your Success, Our Priority",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "58eaf54",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Tell us about the discipline, scope and programme of your project. Our drafting and accounting teams will come back to you with a practical plan and a clear price.</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "5291608",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "a909cc5",
+                        "text": "No. 12, Surapet Main Road, Vinayagapuram, Chennai – 600099",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "e140d32",
+                        "text": "7010001861 / 9710539409",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "6e9442e",
+                        "text": "gmroseeworld@gmail.com · arighnieworld@gmail.com",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "0417cd9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "e5bb55d",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "elements": [],
+                  "settings": {
+                    "html": "\n<style>\n.emr-form{background:#fff;border:1px solid #e8edf5;border-radius:8px;padding:28px}\n.emr-form h3{margin:0 0 18px;font-family:Open Sans,sans-serif}\n.emr-form label{display:block;font:600 14px Montserrat,sans-serif;margin:0 0 6px}\n.emr-form input,.emr-form textarea{width:100%;box-sizing:border-box;border:1px solid #d5dbe6;border-radius:4px;padding:12px;margin:0 0 14px;font:16px Montserrat,sans-serif}\n.emr-form textarea{min-height:120px}\n.emr-form button{background:#3A5BCC;color:#fff;border:0;border-radius:4px;padding:12px 24px;cursor:pointer}\n.emr-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n@media(max-width:700px){.emr-grid{grid-template-columns:1fr}}\n</style>\n<form class=\"emr-form\" action=\"https://formsubmit.co/gmroseeworld@gmail.com\" method=\"POST\">\n  <h3>Send us a message</h3>\n  <input type=\"hidden\" name=\"_subject\" value=\"Services enquiry — Emrose E-World\">\n  <input type=\"hidden\" name=\"_captcha\" value=\"false\">\n  <div class=\"emr-grid\">\n    <div><label>Name</label><input type=\"text\" name=\"name\" required></div>\n    <div><label>Email</label><input type=\"email\" name=\"email\" required></div>\n  </div>\n  <label>Phone</label><input type=\"tel\" name=\"phone\">\n  <label>Message</label><textarea name=\"message\" required></textarea>\n  <button type=\"submit\">Submit</button>\n</form>\n"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

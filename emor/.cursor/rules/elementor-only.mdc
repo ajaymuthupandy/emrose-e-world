@@ -1,0 +1,28 @@
+---
+description: Build this WordPress site only with Hello Elementor and Elementor Theme Builder
+alwaysApply: true
+---
+
+# Elementor-only WordPress build
+
+This site is built on **Hello Elementor** plus **Elementor / Elementor Pro Theme Builder**. Keep this for every task.
+
+## Do
+
+- Keep Hello Elementor as the active theme.
+- Build pages, header, footer, archives, singles, and 404s as Elementor documents and Theme Builder templates.
+- Use installed plugins for functionality (currently Elementor, Elementor Pro, Novamira). Prefer Elementor Pro native features (Theme Builder, custom CSS, popups, forms, Woo widgets if Woo is later installed) over new custom code.
+- Match the active Novamira design (`Emrose E-World`) unless the user asks for a new identity.
+- Load `novamira-design` before visual work. Pre-flight with `novamira/check-design` on front-end HTML, not Elementor JSON.
+
+## Don't
+
+- Do not write or edit PHP (no `functions.php`, no child theme, no custom plugin, no `novamira/execute-php` for site features).
+- Do not touch WordPress core (`wp-admin`, `wp-includes`) or Hello Elementor theme files.
+- Do not use Gutenberg, classic PHP templates, or the `custom-theme-build` skill for layout.
+- Do not install, deactivate, or modify the Novamira plugin, and do not revoke its Application Passwords.
+- Do not invent extra plugins. If a needed plugin is missing, ask first.
+
+## Realization
+
+There is no Elementor realization skill. Stay on Elementor's own editable surface (Theme Builder templates, page documents, kit/site settings). Do not inject foreign `<script>` libraries into the builder.

@@ -1,0 +1,1308 @@
+{
+  "title": "First Floor Residential Plan",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "2fb57e5",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "0645088",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p><a href=\"/\">Home</a> / <a href=\"/shop/\">Shop</a> / First Floor Residential Plan</p>",
+            "align": "left",
+            "text_color": "#55606f",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 20,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "6baa56b",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "4953287",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "47a1455",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/First-Floor.png",
+                      "id": "",
+                      "alt": "First Floor Residential Plan",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "d7fbb8e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "cd6186a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "First Floor Residential Plan",
+                    "header_size": "h1",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 40,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 48,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "d51de4e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><del>₹250.00</del> <strong>₹200.00</strong></p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 30,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "876282a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Save 20%</p>",
+                    "align": "left",
+                    "text_color": "#0a7a3e",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "1da8117",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Plot size</strong> 32’-0” x 36’-10”</p><p><strong>Layout</strong> 1 Bed Room, 1 Hall, 1 Kitchen, 1 Dining Room with service area, 2 Rest Rooms</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "154ae43",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Add to cart",
+                    "link": {
+                      "url": "/cart/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                },
+                {
+                  "id": "15275ac",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Category:</strong> Uncategorized</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6d88c9c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Description",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "1bf7b7e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p><strong>Plot size</strong> 32’-0” x 36’-10”</p><p><strong>Layout</strong> 1 Bed Room, 1 Hall, 1 Kitchen, 1 Dining Room with service area, 2 Rest Rooms</p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "63558db",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#f3f4f6"
+      },
+      "elements": [
+        {
+          "id": "83710f6",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Related products",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "80721f5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "2426685",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "20",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "4b9a608",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                    "align": "left",
+                    "text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "675c0c2",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/North-Facing-300x300.png",
+                      "id": "",
+                      "alt": "North Facing Residential Plan",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "5dababd",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "North Facing Residential Plan",
+                    "header_size": "h5",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "265667e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><del>₹450.00</del> <strong>₹400.00</strong></p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "9291ff8",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "View details",
+                    "link": {
+                      "url": "/product/north-facing-residential-plan/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "4edfea6",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "20",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "f9b9e85",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                    "align": "left",
+                    "text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "65fc229",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/South-Facing-300x300.png",
+                      "id": "",
+                      "alt": "South Facing Residential Plan",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "b2c7a4a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "South Facing Residential Plan",
+                    "header_size": "h5",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "1dd6890",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "865d78c",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "View details",
+                    "link": {
+                      "url": "/product/south-facing-residential-plan/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ba90436",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "20",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "4eec817",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                    "align": "left",
+                    "text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "84e4fe5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/West-Facing-300x300.png",
+                      "id": "",
+                      "alt": "West Facing Residential Plan",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "77ffc05",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "West Facing Residential Plan",
+                    "header_size": "h5",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "48f59ba",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "aa1d907",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "View details",
+                    "link": {
+                      "url": "/product/west-facing-residential-plan/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "59e8fe9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "20",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 23,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "5763899",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                    "align": "left",
+                    "text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "bd32292",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "elements": [],
+                  "settings": {
+                    "image": {
+                      "url": "https://emrose-clone.vercel.app/assets/img/East-Facing-300x300.png",
+                      "id": "",
+                      "alt": "East Facing Residential Plan",
+                      "source": "url",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "8db5261",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "East Facing Residential Plan",
+                    "header_size": "h5",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "8d7e4cb",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "9f2fb13",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "View details",
+                    "link": {
+                      "url": "/product/east-facing-residential-plan/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+file,live_url,bytes,used_in
+2026/08/emrose-favicon-150x150.png,http://demo-site.local/wp-content/uploads/2026/08/emrose-favicon-150x150.png,25873,site icon / favicon
+2026/08/emrose-favicon-300x300.png,http://demo-site.local/wp-content/uploads/2026/08/emrose-favicon-300x300.png,71043,site icon / favicon
+2026/08/emrose-favicon.png,http://demo-site.local/wp-content/uploads/2026/08/emrose-favicon.png,189098,site icon / favicon
+emrose-ref/assets/img/Arighni-Logo-Final-600x450.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Arighni-Logo-Final-600x450.png,197291,about-us.json
+emrose-ref/assets/img/Data-Centre-Plant_1200px-3d60931e.jpeg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Data-Centre-Plant_1200px-3d60931e.jpeg,266150,home.json
+emrose-ref/assets/img/East-Facing-300x300.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/East-Facing-300x300.png,80498,cart.json; first-floor-residential-plan.json; north-facing-residential-plan.json; south-facing-residential-plan.json; west-facing-residential-plan.json
+emrose-ref/assets/img/East-Facing.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/East-Facing.png,100176,east-facing-residential-plan.json; shop.json
+emrose-ref/assets/img/ElectricalELV-scaled-1.jpeg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/ElectricalELV-scaled-1.jpeg,172040,about-us.json
+emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355-150x150.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355-150x150.png,25475,UNUSED
+emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355-600x600.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355-600x600.png,189098,about-us.json
+emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355.png,297091,header.json
+emrose-ref/assets/img/First-Floor-300x300.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/First-Floor-300x300.png,68705,east-facing-residential-plan.json; north-facing-residential-plan.json; south-facing-residential-plan.json; west-facing-residential-plan.json
+emrose-ref/assets/img/First-Floor.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/First-Floor.png,93716,first-floor-residential-plan.json; shop.json
+emrose-ref/assets/img/Gemini_Generated_Image_8979pb8979pb8979-scaled.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Gemini_Generated_Image_8979pb8979pb8979-scaled.png,2277191,about-us.json; services.json
+emrose-ref/assets/img/North-Facing-300x300.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/North-Facing-300x300.png,75329,cart.json; east-facing-residential-plan.json; first-floor-residential-plan.json; south-facing-residential-plan.json; west-facing-residential-plan.json
+emrose-ref/assets/img/North-Facing.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/North-Facing.png,94704,north-facing-residential-plan.json; shop.json
+emrose-ref/assets/img/Picture1-1.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture1-1.jpg,104309,projects.json
+emrose-ref/assets/img/Picture1.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture1.png,21880,about-us.json
+emrose-ref/assets/img/Picture10.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture10.jpg,154540,projects.json
+emrose-ref/assets/img/Picture10.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture10.png,64657,about-us.json
+emrose-ref/assets/img/Picture11.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture11.jpg,233772,projects.json
+emrose-ref/assets/img/Picture12.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture12.jpg,276072,projects.json
+emrose-ref/assets/img/Picture13.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture13.jpg,438096,projects.json
+emrose-ref/assets/img/Picture14.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture14.jpg,235536,projects.json
+emrose-ref/assets/img/Picture15.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture15.jpg,137933,projects.json
+emrose-ref/assets/img/Picture16.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture16.jpg,322172,projects.json
+emrose-ref/assets/img/Picture17.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture17.jpg,260984,projects.json
+emrose-ref/assets/img/Picture18.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture18.jpg,318036,projects.json
+emrose-ref/assets/img/Picture19.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture19.jpg,305425,projects.json
+emrose-ref/assets/img/Picture2.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture2.jpg,174095,projects.json
+emrose-ref/assets/img/Picture21.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture21.jpg,50430,projects.json
+emrose-ref/assets/img/Picture22.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture22.jpg,57382,projects.json
+emrose-ref/assets/img/Picture23-1.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture23-1.jpg,84063,projects.json
+emrose-ref/assets/img/Picture25.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture25.jpg,63154,projects.json
+emrose-ref/assets/img/Picture26-1.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture26-1.png,444566,projects.json
+emrose-ref/assets/img/Picture27.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture27.png,402209,projects.json
+emrose-ref/assets/img/Picture28.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture28.png,369529,projects.json
+emrose-ref/assets/img/Picture29.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture29.png,601525,projects.json
+emrose-ref/assets/img/Picture3.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture3.jpg,50266,projects.json
+emrose-ref/assets/img/Picture3.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture3.png,19905,about-us.json
+emrose-ref/assets/img/Picture4.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture4.jpg,232390,projects.json
+emrose-ref/assets/img/Picture4.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture4.png,18558,about-us.json
+emrose-ref/assets/img/Picture5-2.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture5-2.jpg,23053,about-us.json
+emrose-ref/assets/img/Picture5.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture5.jpg,204964,projects.json
+emrose-ref/assets/img/Picture6-1.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture6-1.jpg,320497,projects.json
+emrose-ref/assets/img/Picture6-2.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture6-2.jpg,5167,about-us.json
+emrose-ref/assets/img/Picture7-1.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture7-1.jpg,285344,projects.json
+emrose-ref/assets/img/Picture7.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture7.png,89669,about-us.json
+emrose-ref/assets/img/Picture8-2.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture8-2.jpg,6204,about-us.json
+emrose-ref/assets/img/Picture8.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture8.jpg,379114,projects.json
+emrose-ref/assets/img/Picture9-2.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture9-2.jpg,9187,about-us.json
+emrose-ref/assets/img/Picture9.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Picture9.jpg,256602,projects.json
+emrose-ref/assets/img/Screenshot-2026-03-24-184218.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Screenshot-2026-03-24-184218.png,398566,about-us.json
+emrose-ref/assets/img/Screenshot-2026-03-24-184322.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Screenshot-2026-03-24-184322.png,317922,about-us.json; shop.json
+emrose-ref/assets/img/South-Facing-300x300.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/South-Facing-300x300.png,80431,cart.json; east-facing-residential-plan.json; first-floor-residential-plan.json; north-facing-residential-plan.json; west-facing-residential-plan.json
+emrose-ref/assets/img/South-Facing.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/South-Facing.png,101152,shop.json; south-facing-residential-plan.json
+emrose-ref/assets/img/Upload-1.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Upload-1.jpg,145173,about-us.json
+emrose-ref/assets/img/Ventilation-Systems-1536x864.jpg.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Ventilation-Systems-1536x864.jpg.webp,90180,UNUSED
+emrose-ref/assets/img/West-Facing-300x300.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/West-Facing-300x300.png,94266,cart.json; east-facing-residential-plan.json; first-floor-residential-plan.json; north-facing-residential-plan.json; south-facing-residential-plan.json
+emrose-ref/assets/img/West-Facing.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/West-Facing.png,126562,shop.json; west-facing-residential-plan.json
+emrose-ref/assets/img/Whoweare.jpg,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Whoweare.jpg,167768,about-us.json
+emrose-ref/assets/img/Why-BIM-and-VDC-Are-Essential-for-Subcontractors-in-Large-Scale-MEP-Projects-1170x646.jpg.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Why-BIM-and-VDC-Are-Essential-for-Subcontractors-in-Large-Scale-MEP-Projects-1170x646.jpg.webp,63376,UNUSED
+emrose-ref/assets/img/arch.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/arch.webp,20782,UNUSED
+emrose-ref/assets/img/ductwork-info.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/ductwork-info.webp,67280,UNUSED
+emrose-ref/assets/img/header-pipes-valve-zone-and-fire-alarm-control-system-at-industrial-plants.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/header-pipes-valve-zone-and-fire-alarm-control-system-at-industrial-plants.webp,54340,UNUSED
+emrose-ref/assets/img/image_1.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/image_1.webp,34982,UNUSED
+emrose-ref/assets/img/image_3.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/image_3.webp,51780,UNUSED
+emrose-ref/assets/img/image_of_client-removebg-preview.png,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/image_of_client-removebg-preview.png,80982,about-us.json
+emrose-ref/assets/img/tenweb_media_SKBJDDHR9.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_SKBJDDHR9.webp,66350,UNUSED
+emrose-ref/assets/img/tenweb_media_sb2ktkzf0.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sb2ktkzf0.webp,191640,UNUSED
+emrose-ref/assets/img/tenweb_media_sferamlzc.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sferamlzc.webp,99108,UNUSED
+emrose-ref/assets/img/tenweb_media_sfvxy5l1r.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sfvxy5l1r.webp,55108,UNUSED
+emrose-ref/assets/img/tenweb_media_shqegtl7n.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_shqegtl7n.webp,87150,about-us.json
+emrose-ref/assets/img/tenweb_media_sixh7yo9n.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sixh7yo9n.webp,37798,UNUSED
+emrose-ref/assets/img/tenweb_media_skbawbrlz.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_skbawbrlz.webp,154662,UNUSED
+emrose-ref/assets/img/tenweb_media_skziyclvr.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_skziyclvr.webp,91632,UNUSED
+emrose-ref/assets/img/tenweb_media_sn8aedulg.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sn8aedulg.webp,94232,careers.json
+emrose-ref/assets/img/tenweb_media_sqmphmykd.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_sqmphmykd.webp,93394,contact-us.json
+emrose-ref/assets/img/tenweb_media_suviwwpz0.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_suviwwpz0.webp,80156,careers.json
+emrose-ref/assets/img/tenweb_media_suymzd6mm.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_suymzd6mm.webp,66272,UNUSED
+emrose-ref/assets/img/tenweb_media_syqsrazs4.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_syqsrazs4.webp,58658,UNUSED
+emrose-ref/assets/img/tenweb_media_szmxzoscm.webp,http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/tenweb_media_szmxzoscm.webp,24774,UNUSED

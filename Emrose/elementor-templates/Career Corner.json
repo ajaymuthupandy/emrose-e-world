@@ -1,0 +1,3600 @@
+{
+  "title": "Career Corner",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "d977c39",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-start",
+        "min_height": {
+          "unit": "vh",
+          "size": 55,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#101722",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#000000",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.6,
+          "sizes": []
+        },
+        "background_image": {
+          "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_skziyclvr.webp",
+          "id": "",
+          "source": "url",
+          "size": "",
+          "alt": ""
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "6d8c5ae",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "1fc1763",
+              "elType": "widget",
+              "widgetType": "heading",
+              "elements": [],
+              "settings": {
+                "title": "Unlock Your Engineering Potential Today",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 57,
+                  "sizes": []
+                }
+              }
+            },
+            {
+              "id": "4bef0cd",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "elements": [],
+              "settings": {
+                "editor": "<p>Discover exciting career opportunities in BIM engineering and accounting with Emrose E-World. Our platform connects you with leading projects and streamlines your path to professional growth. Join our team and build the future!</p>",
+                "align": "left",
+                "text_color": "#FFFCFC",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                }
+              }
+            },
+            {
+              "id": "b3e0fa2",
+              "elType": "widget",
+              "widgetType": "button",
+              "elements": [],
+              "settings": {
+                "text": "Explore Jobs",
+                "link": {
+                  "url": "#careers-openings",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#FFFFFF",
+                "hover_color": "#000000",
+                "button_text_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "button_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "24",
+                  "bottom": "12",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#FFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "106628c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "3e8963b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Join Our Dynamic Team",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "fe6a90f",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p>At Emrose E-World, we offer a vibrant and challenging workplace where your technical skills can make a tangible difference. Our projects encompass a wide range of sectors, including hospitals, IT parks, commercial buildings, and large-scale infrastructure projects. This diversity provides our team with unparalleled opportunities for innovation, continuous learning, and professional development.</p>",
+            "align": "left",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "c42f6a1",
+          "elType": "widget",
+          "widgetType": "image",
+          "elements": [],
+          "settings": {
+            "image": {
+              "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_sferamlzc.webp",
+              "id": "",
+              "alt": "Modern office space with engineers collaborating on a project",
+              "source": "url",
+              "size": ""
+            },
+            "image_size": "full",
+            "align": "center",
+            "image_border_radius": {
+              "unit": "px",
+              "top": "4",
+              "right": "4",
+              "bottom": "4",
+              "left": "4",
+              "isLinked": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "b8bb45c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "b2d959f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Discover the benefits of joining Emrose E-World engineering team.",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "3966f6d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "d9b98e7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "9346935",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-users",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "Collaborative Environment",
+                    "description_text": "Join a team where collaboration is key. Share ideas, learn from experts, and contribute to innovative solutions in a supportive atmosphere.",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "76758b0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "072ccf3",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-graduation-cap",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "Continuous Training",
+                    "description_text": "Enhance your skills with our continuous training programs. Stay updated with the latest technologies and industry best practices to excel in your role.",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cd62689",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "23a82b9",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-globe",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "International Exposure",
+                    "description_text": "Expand your horizons with opportunities for international deputation. Gain valuable experience working on global projects and broaden your professional network.",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "298e637",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "22",
+          "bottom": "40",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "rgba(58, 91, 204, 0.08)"
+      },
+      "elements": [
+        {
+          "id": "c6a4efe",
+          "elType": "widget",
+          "widgetType": "button",
+          "elements": [],
+          "settings": {
+            "text": "Join Our Team",
+            "link": {
+              "url": "#careers-openings",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "center",
+            "background_color": "#3A5BCC",
+            "hover_color": "#FFFFFF",
+            "button_text_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_font_weight": "500",
+            "border_radius": {
+              "unit": "px",
+              "top": "4",
+              "right": "4",
+              "bottom": "4",
+              "left": "4",
+              "isLinked": true
+            },
+            "button_padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "24",
+              "bottom": "12",
+              "left": "24",
+              "isLinked": false
+            },
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#3A5BCC"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a89605",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#f3f4f6"
+      },
+      "elements": [
+        {
+          "id": "33a68ed",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p style=\"text-align:center;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3A5BCC\">Join Our Team</p>",
+            "align": "center",
+            "text_color": "#414a57",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 20,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "eb5d758",
+          "elType": "widget",
+          "widgetType": "heading",
+          "elements": [],
+          "settings": {
+            "title": "Career Opportunities",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#000000",
+            "typography_typography": "custom",
+            "typography_font_family": "Open Sans",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "ca33773",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "elements": [],
+          "settings": {
+            "editor": "<p>Explore our current openings and apply for the role that best matches your experience and expertise.</p>",
+            "align": "center",
+            "text_color": "#55606f",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          }
+        },
+        {
+          "id": "c30e127",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "cee1da9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "889443a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 2 to 5 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "b2846bf",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP BIM Modeler - Mechanical Fire",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "c764967",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "966b00b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; BIM Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "ee5b710",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8e8e5e6",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "7005564",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 2 to 5 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "f9f98fa",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP BIM Modeler - Mechanical HVAC",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "0512d6b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "f334887",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; BIM Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "53a8582",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "0d9344c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "9ea1ab7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 2 to 5 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "cd50de0",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP BIM Modeler - Electrical",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "a20dfdb",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "44879a4",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; BIM Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "41c5379",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "587ceee",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "c902161",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 2 to 5 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "4f61ed3",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP BIM Modeler - Plumbing",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "28ba556",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "72e9a75",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; BIM Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "35fc203",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "64e4fac",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "89aefe0",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 3 to 6 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "1774fb4",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP Designer - Mechanical Fire",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "e7bfd42",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "bd793d1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; Design Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "87b0793",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "56891cb",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "177689a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 3 to 6 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "8207447",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP Designer - Mechanical HVAC",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "7777d01",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "d07222b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; Design Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "140e363",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "211fea5",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "a71cc31",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 3 to 6 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "ce90b4d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP Designer - Electrical",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "5b6fb66",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "8fc382b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; Design Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "823fd42",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "a1b5a6b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "9c22dd8",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 3 to 6 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "66a1e2d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "MEP Designer - Plumbing",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "a80dd06",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "643dbc6",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; Design Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "3c513f9",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "246e41d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "9d7e06b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "d513a28",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Architectural",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "ff4de0b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "dcf84e2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "1fb1fe8",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ccec8be",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "96a20ff",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "3c14232",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Structural",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "815a589",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "5a7a9b6",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "f063082",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cc193d2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "e1a5df8",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "b41e573",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Mechanical Fire",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "ca6eb10",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "a52f38a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "607c408",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "4daba63",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "e884d7b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "d75ee48",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Mechanical HVAC",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "a83c43a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "4e34771",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "5578f5f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "e13f068",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "0de13c5",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "7d85ca5",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Electrical",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "9e7ed3f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "78c9f06",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "aa79ec7",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "c690f58",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "6c57ca6",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Experience: 1 to 4 Years</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "5464aa7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "AutoCAD Draughtsman - Plumbing",
+                    "header_size": "h3",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 26,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "ef8ba1d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Ahmedabad, Gujarat (On-Site)</p>",
+                    "align": "left",
+                    "text_color": "#55606f",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "be03bf1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p><strong>Full Time</strong> &middot; CAD Department</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "3725b49",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "elements": [],
+                  "settings": {
+                    "text": "Apply / More Details",
+                    "link": {
+                      "url": "/contact/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "background_color": "#3A5BCC",
+                    "hover_color": "#FFFFFF",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "4",
+                      "right": "4",
+                      "bottom": "4",
+                      "left": "4",
+                      "isLinked": true
+                    },
+                    "button_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "24",
+                      "bottom": "12",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#3A5BCC"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

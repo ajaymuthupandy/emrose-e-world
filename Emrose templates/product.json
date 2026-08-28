@@ -1,0 +1,51 @@
+{
+    "content": [
+        {
+            "id": "2dc90f10",
+            "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "0",
+                    "row": "0",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "width": {
+                    "unit": "%",
+                    "size": 100
+                }
+            },
+            "elements": [
+                {
+                    "id": "5d84d28a",
+                    "settings": {
+                        "html": "<div class=\"emrose-page\" data-od-id=\"page-product-index\">\r\n<main>\r\n    <section class=\"section\">\r\n        <div class=\"container\">\r\n            <h1 class=\"as-h2\">Residential Plan Drawings</h1>\r\n            <p class=\"lead\">Ready-to-use residential plan drawings from Emrose E-World.</p>\r\n            <p><a class=\"btn\" href=\"/shop/\">View shop</a></p>\r\n        </div>\r\n    </section>\r\n</main>\r\n</div>\r\n"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "html",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "elementor_header_footer",
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Product",
+    "type": "wp-page"
+}

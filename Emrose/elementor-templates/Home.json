@@ -1,0 +1,205 @@
+{
+  "title": "Home",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "6f5facb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-start",
+        "min_height": {
+          "unit": "vh",
+          "size": 100,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#101722",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#000000",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.45,
+          "sizes": []
+        },
+        "background_image": {
+          "url": "https://emrose-clone.vercel.app/assets/img/Data-Centre-Plant_1200px-3d60931e.jpeg",
+          "id": "",
+          "source": "url",
+          "size": "",
+          "alt": ""
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "792450f",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "2964cc1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "elements": [],
+              "settings": {
+                "title": "Welcome to Emrose E-World",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 67,
+                  "sizes": []
+                }
+              }
+            },
+            {
+              "id": "1e8d38e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "elements": [],
+              "settings": {
+                "editor": "<p>At Emrose E-World, our multidisciplinary team of BIM engineers, CAD experts, and accounting professionals deliver accurate, efficient, and sustainable solutions tailored for modern construction and business needs.</p>",
+                "align": "left",
+                "text_color": "#FFFCFC",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                }
+              }
+            },
+            {
+              "id": "104755b",
+              "elType": "widget",
+              "widgetType": "button",
+              "elements": [],
+              "settings": {
+                "text": "Learn More",
+                "link": {
+                  "url": "/about-us/",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#FFFFFF",
+                "hover_color": "#000000",
+                "button_text_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "button_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "24",
+                  "bottom": "12",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#FFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

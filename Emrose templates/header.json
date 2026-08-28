@@ -1,0 +1,2458 @@
+{
+    "content": [
+        {
+            "id": "11220287",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "row",
+                "flex_align_items": "center",
+                "flex_justify_content": "space-between",
+                "min_height": {
+                    "unit": "px",
+                    "size": 97,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "rgba(255,255,255,0.96)",
+                "sticky": "top",
+                "sticky_offset": 0,
+                "custom_css": "selector {\n  backdrop-filter: blur(14px);\n  -webkit-backdrop-filter: blur(14px);\n  border-bottom: 1px solid rgba(20,28,45,0.08);\n  box-shadow: 0 8px 28px rgba(16,24,40,0.06);\n  overflow: visible;\n}\nselector > .e-con-inner {\n  max-width: 1280px;\n  width: 100%;\n  margin-inline: auto;\n  padding: 0 22px !important;\n  box-sizing: border-box;\n  display: flex;\n  flex-direction: row;\n  align-items: center !important;\n  justify-content: space-between;\n  gap: 16px;\n}\nselector > .e-con-inner > .e-con:nth-child(1),\nselector > .e-con-inner > .e-con:nth-child(3) {\n  flex: 0 0 auto !important;\n  width: auto !important;\n  max-width: none !important;\n}\nselector > .e-con-inner > .e-con:nth-child(2) {\n  flex: 1 1 auto !important;\n  min-width: 0;\n  align-items: center;\n  justify-content: center;\n}\nselector .elementor-widget-image img {\n  display: block;\n  max-width: 220px !important;\n  object-fit: contain !important;\n}\nselector .e-n-menu-title-text {\n  font-family: \"Zilla Slab\", serif !important;\n  font-size: 17px !important;\n  font-weight: 600 !important;\n  font-style: italic !important;\n  letter-spacing: 0.4px !important;\n  color: #20293a !important;\n}\nselector .e-n-menu-item:hover .e-n-menu-title-text,\nselector .e-n-menu-item[aria-current=\"page\"] .e-n-menu-title-text,\nselector .e-n-menu-item[aria-expanded=\"true\"] .e-n-menu-title-text {\n  color: #1e3a8a !important;\n}\nselector .elementor-heading-title:hover,\nselector .elementor-heading-title a:hover,\nselector a .elementor-icon-list-text:hover {\n  color: #1e3a8a !important;\n}\n@media (min-width: 1025px) {\n  selector .e-n-menu-content {\n    left: 50% !important;\n    width: min(980px, calc(100vw - 70px)) !important;\n    transform: translateX(-50%) !important;\n  }\n}",
+                "sticky_anchor_link_offset": 120,
+                "min_height_tablet": {
+                    "unit": "px",
+                    "size": 97,
+                    "sizes": []
+                },
+                "min_height_mobile": {
+                    "unit": "px",
+                    "size": 76,
+                    "sizes": []
+                }
+            },
+            "elements": [
+                {
+                    "id": "2825a9b8",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_grow": 0,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "217ffbe",
+                            "settings": {
+                                "image": {
+                                    "url": "http://demo-site.local/wp-content/uploads/emrose-ref/assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355.png",
+                                    "id": "",
+                                    "alt": "Emrose E-World Logo",
+                                    "source": "url",
+                                    "size": ""
+                                },
+                                "image_size": "full",
+                                "align": "left",
+                                "width": {
+                                    "unit": "px",
+                                    "size": 72,
+                                    "sizes": []
+                                },
+                                "height": {
+                                    "unit": "px",
+                                    "size": 72,
+                                    "sizes": []
+                                },
+                                "image_object_fit": "contain",
+                                "link_to": "custom",
+                                "link": {
+                                    "url": "/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "width_tablet": {
+                                    "unit": "px",
+                                    "size": 56,
+                                    "sizes": []
+                                },
+                                "height_tablet": {
+                                    "unit": "px",
+                                    "size": 56,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "height_mobile": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "3d130b6a",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_grow": 1,
+                        "flex_justify_content": "center",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "hide_mobile": "hidden-mobile"
+                    },
+                    "elements": [
+                        {
+                            "id": "bb099d2",
+                            "settings": {
+                                "menu_name": "Primary",
+                                "menu_items": [
+                                    {
+                                        "_id": "ab7053f",
+                                        "item_title": "Home",
+                                        "item_link": {
+                                            "url": "/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "no"
+                                    },
+                                    {
+                                        "_id": "c483e6b",
+                                        "item_title": "About Us",
+                                        "item_link": {
+                                            "url": "/about-us/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "no"
+                                    },
+                                    {
+                                        "_id": "3e89e06",
+                                        "item_title": "Careers",
+                                        "item_link": {
+                                            "url": "/career-corner/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "no"
+                                    },
+                                    {
+                                        "_id": "fb7b877",
+                                        "item_title": "Projects",
+                                        "item_link": {
+                                            "url": "/projects/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "no"
+                                    },
+                                    {
+                                        "_id": "b5a84fc",
+                                        "item_title": "Services",
+                                        "item_link": {
+                                            "url": "/services/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "yes"
+                                    },
+                                    {
+                                        "_id": "2721562",
+                                        "item_title": "Shop",
+                                        "item_link": {
+                                            "url": "/shop/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "item_dropdown_content": "no"
+                                    }
+                                ],
+                                "content_width": "full_width",
+                                "content_horizontal_position": "center",
+                                "item_layout": "horizontal",
+                                "open_on": "hover",
+                                "breakpoint_selector": "tablet",
+                                "menu_item_title_space_between": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "menu_item_title_typography_typography": "custom",
+                                "menu_item_title_typography_font_family": "Zilla Slab",
+                                "menu_item_title_typography_font_size": {
+                                    "unit": "px",
+                                    "size": 17,
+                                    "sizes": []
+                                },
+                                "menu_item_title_typography_font_weight": "600",
+                                "menu_item_title_typography_font_style": "italic",
+                                "menu_item_title_typography_letter_spacing": {
+                                    "unit": "px",
+                                    "size": 0.40000000000000002,
+                                    "sizes": []
+                                },
+                                "menu_item_title_text_color_normal": "#20293a",
+                                "menu_item_title_text_color_hover": "#1e3a8a",
+                                "menu_item_title_text_color_active": "#1e3a8a",
+                                "menu_item_title_padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "16",
+                                    "bottom": "12",
+                                    "left": "16",
+                                    "isLinked": false
+                                },
+                                "item_position_horizontal": "center",
+                                "menu_dropdown_box_border_border": "solid",
+                                "menu_dropdown_box_border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "0",
+                                    "bottom": "1",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "menu_dropdown_box_border_color": "#e6e9ef",
+                                "menu_dropdown_box_shadow_box_shadow_type": "yes",
+                                "menu_dropdown_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 18,
+                                    "blur": 36,
+                                    "spread": 0,
+                                    "color": "rgba(16,42,92,0.18)"
+                                },
+                                "menu_toggle_icon__padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "12",
+                                    "bottom": "12",
+                                    "left": "12",
+                                    "isLinked": true
+                                },
+                                "menu_toggle_icon_border_radius": {
+                                    "unit": "px",
+                                    "top": "8",
+                                    "right": "8",
+                                    "bottom": "8",
+                                    "left": "8",
+                                    "isLinked": true
+                                },
+                                "menu_toggle_icon_distance_from_dropdown": {
+                                    "unit": "px",
+                                    "size": 26,
+                                    "sizes": []
+                                },
+                                "menu_toggle_icon_color_normal": "#102A5C",
+                                "menu_toggle_icon_color_active": "#FFFFFF",
+                                "menu_toggle_icon_background_color_active_background": "classic",
+                                "menu_toggle_icon_background_color_active_color": "#2147B8"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2cb7f2b3",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "Home",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "2cb0fc76",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "About Us",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "1d6428bc",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "Careers",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "73463926",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "Projects",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "efb3ff5",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "Services",
+                                        "flex_direction": "row",
+                                        "flex_gap": {
+                                            "column": "16",
+                                            "row": "16",
+                                            "unit": "px",
+                                            "isLinked": true,
+                                            "size": 16
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "16",
+                                            "right": "18",
+                                            "bottom": "16",
+                                            "left": "18",
+                                            "isLinked": false
+                                        },
+                                        "background_background": "classic",
+                                        "background_color": "#FFFFFF",
+                                        "flex_direction_tablet": "column",
+                                        "flex_direction_mobile": "column",
+                                        "padding_mobile": {
+                                            "unit": "px",
+                                            "top": "14",
+                                            "right": "18",
+                                            "bottom": "18",
+                                            "left": "18",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5cc90ba6",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "flex_direction": "column",
+                                                "flex_gap": {
+                                                    "column": "8",
+                                                    "row": "8",
+                                                    "unit": "px",
+                                                    "isLinked": true,
+                                                    "size": 8
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 25,
+                                                    "sizes": []
+                                                },
+                                                "width_tablet": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "7a56ec67",
+                                                    "settings": {
+                                                        "title": "BIM Consulting Services",
+                                                        "header_size": "h4",
+                                                        "align": "left",
+                                                        "title_color": "#111827",
+                                                        "title_hover_color": "#1e3a8a",
+                                                        "typography_typography": "custom",
+                                                        "typography_font_family": "Zilla Slab",
+                                                        "typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 16,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_weight": "700",
+                                                        "typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 22,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_style": "italic",
+                                                        "typography_letter_spacing": {
+                                                            "unit": "px",
+                                                            "size": 0.40000000000000002,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                        "link": {
+                                                            "url": "http://demo-site.local/services/#bim-consulting",
+                                                            "is_external": "",
+                                                            "nofollow": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "46675d41",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "Implementation & Strategy",
+                                                                "_id": "6f092a7",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#implementation-strategy",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "BIM Coordination & Clash Deduction",
+                                                                "_id": "1f04f90",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-coordination",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "3D Modeling and Content Creation",
+                                                                "_id": "f70a983",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-3d-modeling",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Others",
+                                                                "_id": "c956ff3",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-others",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            }
+                                                        ],
+                                                        "text_color": "#475467",
+                                                        "icon_typography_typography": "custom",
+                                                        "icon_typography_font_family": "Zilla Slab",
+                                                        "icon_typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 15,
+                                                            "sizes": []
+                                                        },
+                                                        "icon_typography_font_weight": "500",
+                                                        "icon_typography_font_style": "italic",
+                                                        "icon_typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 25,
+                                                            "sizes": []
+                                                        },
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": 6,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "6eaa9e81",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "flex_direction": "column",
+                                                "flex_gap": {
+                                                    "column": "8",
+                                                    "row": "8",
+                                                    "unit": "px",
+                                                    "isLinked": true,
+                                                    "size": 8
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 25,
+                                                    "sizes": []
+                                                },
+                                                "width_tablet": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "29adc512",
+                                                    "settings": {
+                                                        "title": "CAD Drafting Services",
+                                                        "header_size": "h4",
+                                                        "align": "left",
+                                                        "title_color": "#111827",
+                                                        "title_hover_color": "#1e3a8a",
+                                                        "typography_typography": "custom",
+                                                        "typography_font_family": "Zilla Slab",
+                                                        "typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 16,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_weight": "700",
+                                                        "typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 22,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_style": "italic",
+                                                        "typography_letter_spacing": {
+                                                            "unit": "px",
+                                                            "size": 0.40000000000000002,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                        "link": {
+                                                            "url": "http://demo-site.local/services/#cad-drafting",
+                                                            "is_external": "",
+                                                            "nofollow": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "4c320c65",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "Piping",
+                                                                "_id": "42ae769",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-piping",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Fire Fighting & Protection System",
+                                                                "_id": "598d2e5",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-fire-fighting",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "HVAC",
+                                                                "_id": "37a676c",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-hvac",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "PHE",
+                                                                "_id": "ba19a3e",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-phe",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Electrical / ELV",
+                                                                "_id": "ac31599",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-electrical-elv",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Architectural",
+                                                                "_id": "02270ac",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-architectural",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Structural",
+                                                                "_id": "13f8529",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-structural",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            }
+                                                        ],
+                                                        "text_color": "#475467",
+                                                        "icon_typography_typography": "custom",
+                                                        "icon_typography_font_family": "Zilla Slab",
+                                                        "icon_typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 15,
+                                                            "sizes": []
+                                                        },
+                                                        "icon_typography_font_weight": "500",
+                                                        "icon_typography_font_style": "italic",
+                                                        "icon_typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 25,
+                                                            "sizes": []
+                                                        },
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": 6,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "6d2f422",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "flex_direction": "column",
+                                                "flex_gap": {
+                                                    "column": "8",
+                                                    "row": "8",
+                                                    "unit": "px",
+                                                    "isLinked": true,
+                                                    "size": 8
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 25,
+                                                    "sizes": []
+                                                },
+                                                "width_tablet": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "60a78a31",
+                                                    "settings": {
+                                                        "title": "BIM Modeling Services",
+                                                        "header_size": "h4",
+                                                        "align": "left",
+                                                        "title_color": "#111827",
+                                                        "title_hover_color": "#1e3a8a",
+                                                        "typography_typography": "custom",
+                                                        "typography_font_family": "Zilla Slab",
+                                                        "typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 16,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_weight": "700",
+                                                        "typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 22,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_style": "italic",
+                                                        "typography_letter_spacing": {
+                                                            "unit": "px",
+                                                            "size": 0.40000000000000002,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                        "link": {
+                                                            "url": "http://demo-site.local/services/#bim-modeling",
+                                                            "is_external": "",
+                                                            "nofollow": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "a8b5d1c",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "Piping",
+                                                                "_id": "849fdf3",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-piping",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Fire Fighting & Protection System",
+                                                                "_id": "b05da03",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-fire-fighting",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "HVAC",
+                                                                "_id": "42e8591",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-hvac",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "PHE",
+                                                                "_id": "1b64577",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-phe",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Electrical / ELV",
+                                                                "_id": "708aa7d",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-electrical-elv",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            }
+                                                        ],
+                                                        "text_color": "#475467",
+                                                        "icon_typography_typography": "custom",
+                                                        "icon_typography_font_family": "Zilla Slab",
+                                                        "icon_typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 15,
+                                                            "sizes": []
+                                                        },
+                                                        "icon_typography_font_weight": "500",
+                                                        "icon_typography_font_style": "italic",
+                                                        "icon_typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 25,
+                                                            "sizes": []
+                                                        },
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": 6,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "1ff5e772",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "flex_direction": "column",
+                                                "flex_gap": {
+                                                    "column": "8",
+                                                    "row": "8",
+                                                    "unit": "px",
+                                                    "isLinked": true,
+                                                    "size": 8
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 25,
+                                                    "sizes": []
+                                                },
+                                                "width_tablet": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "5a71a16c",
+                                                    "settings": {
+                                                        "title": "Deputation Services",
+                                                        "header_size": "h4",
+                                                        "align": "left",
+                                                        "title_color": "#111827",
+                                                        "title_hover_color": "#1e3a8a",
+                                                        "typography_typography": "custom",
+                                                        "typography_font_family": "Zilla Slab",
+                                                        "typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 16,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_weight": "700",
+                                                        "typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 22,
+                                                            "sizes": []
+                                                        },
+                                                        "typography_font_style": "italic",
+                                                        "typography_letter_spacing": {
+                                                            "unit": "px",
+                                                            "size": 0.40000000000000002,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                        "link": {
+                                                            "url": "http://demo-site.local/services/#deputation",
+                                                            "is_external": "",
+                                                            "nofollow": ""
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "heading",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "7b09b7bb",
+                                                    "settings": {
+                                                        "icon_list": [
+                                                            {
+                                                                "text": "BIM Modeler",
+                                                                "_id": "c9247e6",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#deputation",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "CAD Draughtsman",
+                                                                "_id": "8c70bf5",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#deputation",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "Designer Professional",
+                                                                "_id": "fec3985",
+                                                                "selected_icon": {
+                                                                    "value": "",
+                                                                    "library": ""
+                                                                },
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#deputation",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            }
+                                                        ],
+                                                        "text_color": "#475467",
+                                                        "icon_typography_typography": "custom",
+                                                        "icon_typography_font_family": "Zilla Slab",
+                                                        "icon_typography_font_size": {
+                                                            "unit": "px",
+                                                            "size": 15,
+                                                            "sizes": []
+                                                        },
+                                                        "icon_typography_font_weight": "500",
+                                                        "icon_typography_font_style": "italic",
+                                                        "icon_typography_line_height": {
+                                                            "unit": "px",
+                                                            "size": 25,
+                                                            "sizes": []
+                                                        },
+                                                        "space_between": {
+                                                            "unit": "px",
+                                                            "size": 6,
+                                                            "sizes": []
+                                                        },
+                                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "icon-list",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "7d24f727",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "_title": "Shop",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": true,
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": false,
+                            "widgetType": "mega-menu",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "7338ef22",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_grow": 0,
+                        "flex_justify_content": "flex-end",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "hide_mobile": "hidden-mobile"
+                    },
+                    "elements": [
+                        {
+                            "id": "4779ca6c",
+                            "settings": {
+                                "text": "Contact Us",
+                                "link": {
+                                    "url": "/contact/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "right",
+                                "background_color": "#3d63ff",
+                                "background_color_b": "#2343cb",
+                                "background_background": "gradient",
+                                "background_gradient_angle": {
+                                    "unit": "deg",
+                                    "size": 135,
+                                    "sizes": []
+                                },
+                                "button_text_color": "#FFFFFF",
+                                "hover_color": "#FFFFFF",
+                                "button_background_hover_color": "#1e3a8a",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "14",
+                                    "right": "14",
+                                    "bottom": "14",
+                                    "left": "14",
+                                    "isLinked": true
+                                },
+                                "button_padding": {
+                                    "unit": "px",
+                                    "top": "14",
+                                    "right": "22",
+                                    "bottom": "14",
+                                    "left": "22",
+                                    "isLinked": false
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Zilla Slab",
+                                "typography_font_size": {
+                                    "unit": "px",
+                                    "size": 15,
+                                    "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                },
+                                "typography_font_style": "italic",
+                                "button_padding_mobile": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "18",
+                                    "bottom": "12",
+                                    "left": "18",
+                                    "isLinked": false
+                                },
+                                "typography_font_size_mobile": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "typography_line_height_mobile": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "45c4ef54",
+                    "settings": {
+                        "content_width": "full",
+                        "_title": "Mobile Nav Toggle",
+                        "flex_grow": 0,
+                        "flex_direction": "row",
+                        "flex_justify_content": "flex-end",
+                        "flex_align_items": "center",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "hide_desktop": "hidden-desktop",
+                        "hide_tablet": "hidden-tablet"
+                    },
+                    "elements": [
+                        {
+                            "id": "5d94cd4f",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-bars",
+                                    "library": "fa-solid"
+                                },
+                                "view": "default",
+                                "align": "center",
+                                "size": {
+                                    "unit": "px",
+                                    "size": 22,
+                                    "sizes": []
+                                },
+                                "primary_color": "#102A5C",
+                                "hover_primary_color": "#2147B8",
+                                "link": {
+                                    "url": "",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": "aria-label|Open navigation menu"
+                                },
+                                "__dynamic__": {
+                                    "link": "[elementor-tag id=\"ocbg41f\" name=\"off-canvas\" settings=\"%7B%22action%22%3A%22toggle%22%2C%22off_canvas%22%3A%22emroc001%22%7D\"]"
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "11",
+                                    "right": "11",
+                                    "bottom": "11",
+                                    "left": "11",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "71523d94",
+            "settings": {
+                "content_width": "full",
+                "_title": "Mobile Off-Canvas",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "min_height": {
+                    "unit": "px",
+                    "size": 0,
+                    "sizes": []
+                },
+                "hide_desktop": "hidden-desktop",
+                "hide_tablet": "hidden-tablet"
+            },
+            "elements": [
+                {
+                    "id": "24db5264",
+                    "settings": {
+                        "off_canvas_name": "Mobile Navigation",
+                        "wrapper_html_tag": "nav",
+                        "horizontal_position": "flex-end",
+                        "width": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "height": "custom",
+                        "custom_height": {
+                            "unit": "vh",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "offcanvas_animation_duration": {
+                            "unit": "s",
+                            "size": 0.25,
+                            "sizes": []
+                        },
+                        "has_overlay": "yes",
+                        "overlay_background_background": "classic",
+                        "overlay_background_color": "rgba(16,42,92,0.55)",
+                        "prevent_scroll": "yes",
+                        "background_background": "classic",
+                        "background_color": "#FFFFFF"
+                    },
+                    "elements": [
+                        {
+                            "id": "758de033",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "22",
+                                    "bottom": "28",
+                                    "left": "22",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "529e6969",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "row",
+                                        "flex_justify_content": "flex-end",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "2",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "6811193",
+                                            "settings": {
+                                                "selected_icon": {
+                                                    "value": "fas fa-times",
+                                                    "library": "fa-solid"
+                                                },
+                                                "view": "default",
+                                                "align": "center",
+                                                "size": {
+                                                    "unit": "px",
+                                                    "size": 20,
+                                                    "sizes": []
+                                                },
+                                                "primary_color": "#102A5C",
+                                                "hover_primary_color": "#2147B8",
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": "aria-label|Close navigation menu"
+                                                },
+                                                "__dynamic__": {
+                                                    "link": "[elementor-tag id=\"ocbg716\" name=\"off-canvas\" settings=\"%7B%22action%22%3A%22close%22%2C%22off_canvas%22%3A%22emroc001%22%7D\"]"
+                                                },
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "11",
+                                                    "right": "11",
+                                                    "bottom": "11",
+                                                    "left": "11",
+                                                    "isLinked": true
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "icon",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "1d4522e1",
+                                    "settings": {
+                                        "icon_typography_typography": "custom",
+                                        "icon_typography_font_family": "Zilla Slab",
+                                        "icon_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "600",
+                                        "icon_typography_font_style": "italic",
+                                        "icon_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "text_color": "#102A5C",
+                                        "text_color_hover": "#2147B8",
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "text_indent": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "_padding": {
+                                            "unit": "px",
+                                            "top": "13",
+                                            "right": "0",
+                                            "bottom": "13",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "icon_list": [
+                                            {
+                                                "text": "Home",
+                                                "link": {
+                                                    "url": "/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "_id": "ocli1"
+                                            },
+                                            {
+                                                "text": "About Us",
+                                                "link": {
+                                                    "url": "/about-us/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "_id": "ocli2"
+                                            },
+                                            {
+                                                "text": "Careers",
+                                                "link": {
+                                                    "url": "/career-corner/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "_id": "ocli3"
+                                            },
+                                            {
+                                                "text": "Projects",
+                                                "link": {
+                                                    "url": "/projects/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "_id": "ocli4"
+                                            }
+                                        ]
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "67684655",
+                                    "settings": {
+                                        "items": [
+                                            {
+                                                "_id": "ocacc01",
+                                                "item_title": "Services"
+                                            }
+                                        ],
+                                        "default_state": "collapsed",
+                                        "max_items_expended": "one",
+                                        "title_tag": "div",
+                                        "n_accordion_animation_duration": {
+                                            "unit": "ms",
+                                            "size": 250,
+                                            "sizes": []
+                                        },
+                                        "accordion_item_title_icon": {
+                                            "value": "fas fa-chevron-down",
+                                            "library": "fa-solid"
+                                        },
+                                        "accordion_item_title_icon_active": {
+                                            "value": "fas fa-chevron-up",
+                                            "library": "fa-solid"
+                                        },
+                                        "accordion_item_title_position_horizontal": "stretch",
+                                        "accordion_padding": {
+                                            "unit": "px",
+                                            "top": "13",
+                                            "right": "0",
+                                            "bottom": "13",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "title_typography_typography": "custom",
+                                        "title_typography_font_family": "Zilla Slab",
+                                        "title_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        },
+                                        "title_typography_font_weight": "600",
+                                        "title_typography_font_style": "italic",
+                                        "title_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "title_typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "normal_title_color": "#102A5C",
+                                        "hover_title_color": "#2147B8",
+                                        "active_title_color": "#2147B8",
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 13,
+                                            "sizes": []
+                                        },
+                                        "normal_icon_color": "#2147B8",
+                                        "active_icon_color": "#2147B8",
+                                        "icon_spacing": {
+                                            "unit": "px",
+                                            "size": 8,
+                                            "sizes": []
+                                        },
+                                        "accordion_item_title_icon_position": "end",
+                                        "accordion_border_normal_border": "none",
+                                        "accordion_border_hover_border": "none",
+                                        "accordion_border_active_border": "none",
+                                        "content_border_border": "none",
+                                        "accordion_item_title_distance_from_content": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "6ab77980",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "_title": "Services",
+                                                "flex_direction": "column",
+                                                "flex_gap": {
+                                                    "column": "20",
+                                                    "row": "20",
+                                                    "unit": "px",
+                                                    "isLinked": true,
+                                                    "size": 20
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "6",
+                                                    "right": "2",
+                                                    "bottom": "10",
+                                                    "left": "2",
+                                                    "isLinked": false
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "5138279d",
+                                                    "settings": {
+                                                        "content_width": "full",
+                                                        "flex_direction": "column",
+                                                        "flex_gap": {
+                                                            "column": "8",
+                                                            "row": "8",
+                                                            "unit": "px",
+                                                            "isLinked": true,
+                                                            "size": 8
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": true
+                                                        },
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": 100,
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "68258b5f",
+                                                            "settings": {
+                                                                "title": "BIM Consulting Services",
+                                                                "header_size": "h4",
+                                                                "align": "left",
+                                                                "title_color": "#111827",
+                                                                "title_hover_color": "#1e3a8a",
+                                                                "typography_typography": "custom",
+                                                                "typography_font_family": "Zilla Slab",
+                                                                "typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 16,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_weight": "700",
+                                                                "typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 22,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_style": "italic",
+                                                                "typography_letter_spacing": {
+                                                                    "unit": "px",
+                                                                    "size": 0.40000000000000002,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-consulting",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "heading",
+                                                            "elType": "widget"
+                                                        },
+                                                        {
+                                                            "id": "13f3fc42",
+                                                            "settings": {
+                                                                "icon_list": [
+                                                                    {
+                                                                        "text": "Implementation & Strategy",
+                                                                        "_id": "6f092a7",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#implementation-strategy",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "BIM Coordination & Clash Deduction",
+                                                                        "_id": "1f04f90",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-coordination",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "3D Modeling and Content Creation",
+                                                                        "_id": "f70a983",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-3d-modeling",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Others",
+                                                                        "_id": "c956ff3",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-others",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "text_color": "#475467",
+                                                                "icon_typography_typography": "custom",
+                                                                "icon_typography_font_family": "Zilla Slab",
+                                                                "icon_typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 15,
+                                                                    "sizes": []
+                                                                },
+                                                                "icon_typography_font_weight": "500",
+                                                                "icon_typography_font_style": "italic",
+                                                                "icon_typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 25,
+                                                                    "sizes": []
+                                                                },
+                                                                "space_between": {
+                                                                    "unit": "px",
+                                                                    "size": 6,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "icon-list",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "4c13fe5",
+                                                    "settings": {
+                                                        "content_width": "full",
+                                                        "flex_direction": "column",
+                                                        "flex_gap": {
+                                                            "column": "8",
+                                                            "row": "8",
+                                                            "unit": "px",
+                                                            "isLinked": true,
+                                                            "size": 8
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": true
+                                                        },
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": 100,
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "47230321",
+                                                            "settings": {
+                                                                "title": "CAD Drafting Services",
+                                                                "header_size": "h4",
+                                                                "align": "left",
+                                                                "title_color": "#111827",
+                                                                "title_hover_color": "#1e3a8a",
+                                                                "typography_typography": "custom",
+                                                                "typography_font_family": "Zilla Slab",
+                                                                "typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 16,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_weight": "700",
+                                                                "typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 22,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_style": "italic",
+                                                                "typography_letter_spacing": {
+                                                                    "unit": "px",
+                                                                    "size": 0.40000000000000002,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#cad-drafting",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "heading",
+                                                            "elType": "widget"
+                                                        },
+                                                        {
+                                                            "id": "1c335f1e",
+                                                            "settings": {
+                                                                "icon_list": [
+                                                                    {
+                                                                        "text": "Piping",
+                                                                        "_id": "42ae769",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-piping",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Fire Fighting & Protection System",
+                                                                        "_id": "598d2e5",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-fire-fighting",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "HVAC",
+                                                                        "_id": "37a676c",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-hvac",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "PHE",
+                                                                        "_id": "ba19a3e",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-phe",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Electrical / ELV",
+                                                                        "_id": "ac31599",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-electrical-elv",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Architectural",
+                                                                        "_id": "02270ac",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-architectural",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Structural",
+                                                                        "_id": "13f8529",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#cad-structural",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "text_color": "#475467",
+                                                                "icon_typography_typography": "custom",
+                                                                "icon_typography_font_family": "Zilla Slab",
+                                                                "icon_typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 15,
+                                                                    "sizes": []
+                                                                },
+                                                                "icon_typography_font_weight": "500",
+                                                                "icon_typography_font_style": "italic",
+                                                                "icon_typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 25,
+                                                                    "sizes": []
+                                                                },
+                                                                "space_between": {
+                                                                    "unit": "px",
+                                                                    "size": 6,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "icon-list",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "5b52108a",
+                                                    "settings": {
+                                                        "content_width": "full",
+                                                        "flex_direction": "column",
+                                                        "flex_gap": {
+                                                            "column": "8",
+                                                            "row": "8",
+                                                            "unit": "px",
+                                                            "isLinked": true,
+                                                            "size": 8
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": true
+                                                        },
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": 100,
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "4bf4fe6f",
+                                                            "settings": {
+                                                                "title": "BIM Modeling Services",
+                                                                "header_size": "h4",
+                                                                "align": "left",
+                                                                "title_color": "#111827",
+                                                                "title_hover_color": "#1e3a8a",
+                                                                "typography_typography": "custom",
+                                                                "typography_font_family": "Zilla Slab",
+                                                                "typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 16,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_weight": "700",
+                                                                "typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 22,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_style": "italic",
+                                                                "typography_letter_spacing": {
+                                                                    "unit": "px",
+                                                                    "size": 0.40000000000000002,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#bim-modeling",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "heading",
+                                                            "elType": "widget"
+                                                        },
+                                                        {
+                                                            "id": "6301b9a",
+                                                            "settings": {
+                                                                "icon_list": [
+                                                                    {
+                                                                        "text": "Piping",
+                                                                        "_id": "849fdf3",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-piping",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Fire Fighting & Protection System",
+                                                                        "_id": "b05da03",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-fire-fighting",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "HVAC",
+                                                                        "_id": "42e8591",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-hvac",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "PHE",
+                                                                        "_id": "1b64577",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-phe",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Electrical / ELV",
+                                                                        "_id": "708aa7d",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#bim-electrical-elv",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "text_color": "#475467",
+                                                                "icon_typography_typography": "custom",
+                                                                "icon_typography_font_family": "Zilla Slab",
+                                                                "icon_typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 15,
+                                                                    "sizes": []
+                                                                },
+                                                                "icon_typography_font_weight": "500",
+                                                                "icon_typography_font_style": "italic",
+                                                                "icon_typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 25,
+                                                                    "sizes": []
+                                                                },
+                                                                "space_between": {
+                                                                    "unit": "px",
+                                                                    "size": 6,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "icon-list",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "1cffeb96",
+                                                    "settings": {
+                                                        "content_width": "full",
+                                                        "flex_direction": "column",
+                                                        "flex_gap": {
+                                                            "column": "8",
+                                                            "row": "8",
+                                                            "unit": "px",
+                                                            "isLinked": true,
+                                                            "size": 8
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": true
+                                                        },
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": 100,
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "29aff028",
+                                                            "settings": {
+                                                                "title": "Deputation Services",
+                                                                "header_size": "h4",
+                                                                "align": "left",
+                                                                "title_color": "#111827",
+                                                                "title_hover_color": "#1e3a8a",
+                                                                "typography_typography": "custom",
+                                                                "typography_font_family": "Zilla Slab",
+                                                                "typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 16,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_weight": "700",
+                                                                "typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 22,
+                                                                    "sizes": []
+                                                                },
+                                                                "typography_font_style": "italic",
+                                                                "typography_letter_spacing": {
+                                                                    "unit": "px",
+                                                                    "size": 0.40000000000000002,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }",
+                                                                "link": {
+                                                                    "url": "http://demo-site.local/services/#deputation",
+                                                                    "is_external": "",
+                                                                    "nofollow": ""
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "heading",
+                                                            "elType": "widget"
+                                                        },
+                                                        {
+                                                            "id": "2a438375",
+                                                            "settings": {
+                                                                "icon_list": [
+                                                                    {
+                                                                        "text": "BIM Modeler",
+                                                                        "_id": "c9247e6",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#deputation",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "CAD Draughtsman",
+                                                                        "_id": "8c70bf5",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#deputation",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "text": "Designer Professional",
+                                                                        "_id": "fec3985",
+                                                                        "selected_icon": {
+                                                                            "value": "",
+                                                                            "library": ""
+                                                                        },
+                                                                        "link": {
+                                                                            "url": "http://demo-site.local/services/#deputation",
+                                                                            "is_external": "",
+                                                                            "nofollow": ""
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "text_color": "#475467",
+                                                                "icon_typography_typography": "custom",
+                                                                "icon_typography_font_family": "Zilla Slab",
+                                                                "icon_typography_font_size": {
+                                                                    "unit": "px",
+                                                                    "size": 15,
+                                                                    "sizes": []
+                                                                },
+                                                                "icon_typography_font_weight": "500",
+                                                                "icon_typography_font_style": "italic",
+                                                                "icon_typography_line_height": {
+                                                                    "unit": "px",
+                                                                    "size": 25,
+                                                                    "sizes": []
+                                                                },
+                                                                "space_between": {
+                                                                    "unit": "px",
+                                                                    "size": 6,
+                                                                    "sizes": []
+                                                                },
+                                                                "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "icon-list",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": false,
+                                    "widgetType": "nested-accordion",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3a839c5a",
+                                    "settings": {
+                                        "icon_typography_typography": "custom",
+                                        "icon_typography_font_family": "Zilla Slab",
+                                        "icon_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 18,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "600",
+                                        "icon_typography_font_style": "italic",
+                                        "icon_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "text_color": "#102A5C",
+                                        "text_color_hover": "#2147B8",
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "text_indent": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "_padding": {
+                                            "unit": "px",
+                                            "top": "13",
+                                            "right": "0",
+                                            "bottom": "13",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "icon_list": [
+                                            {
+                                                "text": "Shop",
+                                                "link": {
+                                                    "url": "/shop/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "_id": "ocli5"
+                                            }
+                                        ]
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "1d7ed99d",
+                                    "settings": {
+                                        "style": "solid",
+                                        "color": "#e6e9ef",
+                                        "weight": {
+                                            "unit": "px",
+                                            "size": 1,
+                                            "sizes": []
+                                        },
+                                        "width": {
+                                            "unit": "%",
+                                            "size": 100,
+                                            "sizes": []
+                                        },
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "1bcd3360",
+                                    "settings": {
+                                        "text": "Contact Us →",
+                                        "link": {
+                                            "url": "/contact/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "justify",
+                                        "background_color": "#2147B8",
+                                        "button_background_hover_color": "#102A5C",
+                                        "button_text_color": "#FFFFFF",
+                                        "hover_color": "#FFFFFF",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "6",
+                                            "right": "6",
+                                            "bottom": "6",
+                                            "left": "6",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "16",
+                                            "right": "20",
+                                            "bottom": "16",
+                                            "left": "20",
+                                            "isLinked": false
+                                        },
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_font_style": "italic",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": false,
+                    "widgetType": "off-canvas",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "custom_css": "@media (max-width: 1024px) {\n  .elementor-location-header .elementor-element-24d567d > .e-con-inner {\n    flex-direction: row !important;\n    flex-wrap: nowrap !important;\n    align-items: center !important;\n    gap: 8px !important;\n  }\n}\n"
+    },
+    "version": "0.4",
+    "title": "EMROSE — Header",
+    "type": "header"
+}

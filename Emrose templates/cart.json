@@ -1,0 +1,1065 @@
+{
+    "content": [
+        {
+            "id": "6314d4db",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "20",
+                    "row": "20",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 20
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "22",
+                    "bottom": "40",
+                    "left": "22",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "3199f5e0",
+                    "settings": {
+                        "title": "Cart",
+                        "header_size": "h1",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 48,
+                            "sizes": []
+                        },
+                        "typography_line_height": {
+                            "unit": "px",
+                            "size": 57,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7d00a769",
+                    "settings": {
+                        "editor": "<p>Your cart is currently empty.</p>",
+                        "align": "left",
+                        "text_color": "#55606f",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 18,
+                            "sizes": []
+                        },
+                        "typography_line_height": {
+                            "unit": "px",
+                            "size": 32,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "46c2e062",
+                    "settings": {
+                        "text": "Return to shop",
+                        "link": {
+                            "url": "/shop/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "align": "left",
+                        "background_color": "#3A5BCC",
+                        "hover_color": "#FFFFFF",
+                        "button_text_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 14,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "border_radius": {
+                            "unit": "px",
+                            "top": "4",
+                            "right": "4",
+                            "bottom": "4",
+                            "left": "4",
+                            "isLinked": true
+                        },
+                        "button_padding": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "24",
+                            "bottom": "12",
+                            "left": "24",
+                            "isLinked": false
+                        },
+                        "border_border": "solid",
+                        "border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "border_color": "#3A5BCC"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "5df8d45b",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "20",
+                    "row": "20",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 20
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "22",
+                    "bottom": "80",
+                    "left": "22",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "50017990",
+                    "settings": {
+                        "title": "New in store",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_weight": "700"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "567d8ca6",
+                    "settings": {
+                        "content_width": "full",
+                        "boxed_width": {
+                            "unit": "px",
+                            "size": 1280,
+                            "sizes": []
+                        },
+                        "flex_direction": "row",
+                        "flex_gap": {
+                            "column": "16",
+                            "row": "16",
+                            "unit": "px",
+                            "isLinked": true,
+                            "size": 16
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "flex_wrap": "wrap",
+                        "width": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5bf1bf77",
+                            "settings": {
+                                "content_width": "full",
+                                "boxed_width": {
+                                    "unit": "px",
+                                    "size": 1280,
+                                    "sizes": []
+                                },
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "12",
+                                    "bottom": "20",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#FFFFFF",
+                                "border_border": "solid",
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "border_color": "#e8edf5",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "4",
+                                    "right": "4",
+                                    "bottom": "4",
+                                    "left": "4",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "6cd29cfd",
+                                    "settings": {
+                                        "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                                        "align": "left",
+                                        "text_color": "#FFFFFF",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4f155da8",
+                                    "settings": {
+                                        "image": {
+                                            "url": "/wp-content/uploads/emrose-ref/assets/img/North-Facing-300x300.png",
+                                            "id": "",
+                                            "alt": "North Facing Residential Plan",
+                                            "source": "url",
+                                            "size": ""
+                                        },
+                                        "image_size": "full",
+                                        "align": "center",
+                                        "image_border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "384c6b34",
+                                    "settings": {
+                                        "title": "North Facing Residential Plan",
+                                        "header_size": "h5",
+                                        "align": "left",
+                                        "title_color": "#000000",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_weight": "700",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4a6f3750",
+                                    "settings": {
+                                        "editor": "<p><del>₹450.00</del> <strong>₹400.00</strong></p>",
+                                        "align": "left",
+                                        "text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "33aa7317",
+                                    "settings": {
+                                        "text": "View details",
+                                        "link": {
+                                            "url": "/product/north-facing-residential-plan/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "background_color": "transparent",
+                                        "hover_color": "#FFFFFF",
+                                        "button_text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "24",
+                                            "bottom": "12",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "border_color": "#3A5BCC"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "1a4b963d",
+                            "settings": {
+                                "content_width": "full",
+                                "boxed_width": {
+                                    "unit": "px",
+                                    "size": 1280,
+                                    "sizes": []
+                                },
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "12",
+                                    "bottom": "20",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#FFFFFF",
+                                "border_border": "solid",
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "border_color": "#e8edf5",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "4",
+                                    "right": "4",
+                                    "bottom": "4",
+                                    "left": "4",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "712d178b",
+                                    "settings": {
+                                        "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                                        "align": "left",
+                                        "text_color": "#FFFFFF",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "44d9c695",
+                                    "settings": {
+                                        "image": {
+                                            "url": "/wp-content/uploads/emrose-ref/assets/img/South-Facing-300x300.png",
+                                            "id": "",
+                                            "alt": "South Facing Residential Plan",
+                                            "source": "url",
+                                            "size": ""
+                                        },
+                                        "image_size": "full",
+                                        "align": "center",
+                                        "image_border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4d830158",
+                                    "settings": {
+                                        "title": "South Facing Residential Plan",
+                                        "header_size": "h5",
+                                        "align": "left",
+                                        "title_color": "#000000",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_weight": "700",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4eaa2c6a",
+                                    "settings": {
+                                        "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                                        "align": "left",
+                                        "text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "5f1bd8e1",
+                                    "settings": {
+                                        "text": "View details",
+                                        "link": {
+                                            "url": "/product/south-facing-residential-plan/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "background_color": "transparent",
+                                        "hover_color": "#FFFFFF",
+                                        "button_text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "24",
+                                            "bottom": "12",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "border_color": "#3A5BCC"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "58acd576",
+                            "settings": {
+                                "content_width": "full",
+                                "boxed_width": {
+                                    "unit": "px",
+                                    "size": 1280,
+                                    "sizes": []
+                                },
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "12",
+                                    "bottom": "20",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#FFFFFF",
+                                "border_border": "solid",
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "border_color": "#e8edf5",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "4",
+                                    "right": "4",
+                                    "bottom": "4",
+                                    "left": "4",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "198cc6c3",
+                                    "settings": {
+                                        "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                                        "align": "left",
+                                        "text_color": "#FFFFFF",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "481cf14e",
+                                    "settings": {
+                                        "image": {
+                                            "url": "/wp-content/uploads/emrose-ref/assets/img/West-Facing-300x300.png",
+                                            "id": "",
+                                            "alt": "West Facing Residential Plan",
+                                            "source": "url",
+                                            "size": ""
+                                        },
+                                        "image_size": "full",
+                                        "align": "center",
+                                        "image_border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "5f4f0eff",
+                                    "settings": {
+                                        "title": "West Facing Residential Plan",
+                                        "header_size": "h5",
+                                        "align": "left",
+                                        "title_color": "#000000",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_weight": "700",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "501f4dff",
+                                    "settings": {
+                                        "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                                        "align": "left",
+                                        "text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3b4683f3",
+                                    "settings": {
+                                        "text": "View details",
+                                        "link": {
+                                            "url": "/product/west-facing-residential-plan/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "background_color": "transparent",
+                                        "hover_color": "#FFFFFF",
+                                        "button_text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "24",
+                                            "bottom": "12",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "border_color": "#3A5BCC"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "5c9ab40c",
+                            "settings": {
+                                "content_width": "full",
+                                "boxed_width": {
+                                    "unit": "px",
+                                    "size": 1280,
+                                    "sizes": []
+                                },
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "16",
+                                    "row": "16",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "12",
+                                    "right": "12",
+                                    "bottom": "20",
+                                    "left": "12",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "background_background": "classic",
+                                "background_color": "#FFFFFF",
+                                "border_border": "solid",
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "border_color": "#e8edf5",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "4",
+                                    "right": "4",
+                                    "bottom": "4",
+                                    "left": "4",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "22bf00a2",
+                                    "settings": {
+                                        "editor": "<p style=\"background:#3A5BCC;color:#fff;display:inline-block;padding:4px 10px;border-radius:4px;font-size:12px\">Sale</p>",
+                                        "align": "left",
+                                        "text_color": "#FFFFFF",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "251c507c",
+                                    "settings": {
+                                        "image": {
+                                            "url": "/wp-content/uploads/emrose-ref/assets/img/East-Facing-300x300.png",
+                                            "id": "",
+                                            "alt": "East Facing Residential Plan",
+                                            "source": "url",
+                                            "size": ""
+                                        },
+                                        "image_size": "full",
+                                        "align": "center",
+                                        "image_border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4236c641",
+                                    "settings": {
+                                        "title": "East Facing Residential Plan",
+                                        "header_size": "h5",
+                                        "align": "left",
+                                        "title_color": "#000000",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_weight": "700",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 19,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "5d58674",
+                                    "settings": {
+                                        "editor": "<p><del>₹350.00</del> <strong>₹300.00</strong></p>",
+                                        "align": "left",
+                                        "text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4a7e89a1",
+                                    "settings": {
+                                        "text": "View details",
+                                        "link": {
+                                            "url": "/product/east-facing-residential-plan/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "background_color": "transparent",
+                                        "hover_color": "#FFFFFF",
+                                        "button_text_color": "#3A5BCC",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "24",
+                                            "bottom": "12",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "border_color": "#3A5BCC"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "elementor_header_footer",
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Cart",
+    "type": "wp-page"
+}

@@ -1,0 +1,847 @@
+{
+    "content": [
+        {
+            "id": "2a44cd5e",
+            "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#081224",
+                "custom_css": "selector { background: linear-gradient(180deg,#081224 0%,#0b1730 50%,#0d1b36 100%) !important; }"
+            },
+            "elements": [
+                {
+                    "id": "2a1982e7",
+                    "settings": {
+                        "content_width": "boxed",
+                        "boxed_width": {
+                            "unit": "px",
+                            "size": 1280,
+                            "sizes": []
+                        },
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_gap": {
+                            "column": "24",
+                            "row": "24",
+                            "unit": "px",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "22",
+                            "bottom": "24",
+                            "left": "22",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "21377b3b",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "10",
+                                    "row": "10",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 10
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 47,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "3aab724d",
+                                    "settings": {
+                                        "editor": "<p>Professional Support Services</p>",
+                                        "align": "left",
+                                        "text_color": "#c9d6e6",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "b86d4ce",
+                                    "settings": {
+                                        "title": "Emrose E-World",
+                                        "header_size": "h3",
+                                        "align": "left",
+                                        "title_color": "#FFFFFF",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 30,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "163a5ee1",
+                                    "settings": {
+                                        "editor": "<p>Delivering dependable drafting, accounting, and business support solutions with a focus on precision, professionalism, and long-term client value.</p>",
+                                        "align": "left",
+                                        "text_color": "#c9d6e6",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "500",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "2e4cbbc5",
+                                    "settings": {
+                                        "text": "Contact Us",
+                                        "link": {
+                                            "url": "/contact/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "button_text_color": "#FFFFFF",
+                                        "background_color": "#3A5BCC",
+                                        "hover_color": "#FFFFFF",
+                                        "button_background_hover_color": "#1e3a8a",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "4",
+                                            "right": "4",
+                                            "bottom": "4",
+                                            "left": "4",
+                                            "isLinked": true
+                                        },
+                                        "button_padding": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "22",
+                                            "bottom": "12",
+                                            "left": "22",
+                                            "isLinked": false
+                                        },
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "5fd7cafc",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 8
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 47,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "7ce27d4c",
+                                    "settings": {
+                                        "title": "Modeling & Draughting",
+                                        "header_size": "h4",
+                                        "align": "left",
+                                        "title_color": "#FFFFFF",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "32462f53",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "AutoCAD",
+                                                "_id": "3775062",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#cad-drafting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "BIM",
+                                                "_id": "236f8e7",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#bim-modeling",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Autoplant 3D",
+                                                "_id": "0125a7d",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#cad-drafting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "SP3D/ED3D",
+                                                "_id": "0895225",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#cad-drafting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "text_color": "#c9d6e6",
+                                        "icon_typography_typography": "custom",
+                                        "icon_typography_font_family": "Zilla Slab",
+                                        "icon_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "500",
+                                        "icon_typography_font_style": "italic",
+                                        "icon_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 6,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "5a5aa589",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 8
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 47,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "6b1c330a",
+                                    "settings": {
+                                        "title": "Accounting",
+                                        "header_size": "h4",
+                                        "align": "left",
+                                        "title_color": "#FFFFFF",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "60c0668c",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "Maintaining Accounts",
+                                                "_id": "eed8ff6",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#accounting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Direct & Indirect Taxes",
+                                                "_id": "4380563",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#accounting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Registration Services",
+                                                "_id": "578b2f5",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/services/#accounting",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "text_color": "#c9d6e6",
+                                        "icon_typography_typography": "custom",
+                                        "icon_typography_font_family": "Zilla Slab",
+                                        "icon_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "500",
+                                        "icon_typography_font_style": "italic",
+                                        "icon_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 6,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "5b34cc12",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_gap": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "unit": "px",
+                                    "isLinked": true,
+                                    "size": 8
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 23,
+                                    "sizes": []
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 47,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "21ccef5f",
+                                    "settings": {
+                                        "title": "Company",
+                                        "header_size": "h4",
+                                        "align": "left",
+                                        "title_color": "#FFFFFF",
+                                        "title_hover_color": "#1e3a8a",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Zilla Slab",
+                                        "typography_font_size": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "700",
+                                        "typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "typography_font_style": "italic",
+                                        "typography_letter_spacing": {
+                                            "unit": "px",
+                                            "size": 0.40000000000000002,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-heading-title { margin: 0; letter-spacing: 0.4px; }\nselector .elementor-heading-title:hover, selector .elementor-heading-title a:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "75ab1d81",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "About Us",
+                                                "_id": "d3b2535",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/about-us/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Careers",
+                                                "_id": "9e7d864",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/career-corner/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Projects",
+                                                "_id": "b9db9e6",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/projects/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Contact",
+                                                "_id": "eed7e61",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/contact/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "text_color": "#c9d6e6",
+                                        "icon_typography_typography": "custom",
+                                        "icon_typography_font_family": "Zilla Slab",
+                                        "icon_typography_font_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "500",
+                                        "icon_typography_font_style": "italic",
+                                        "icon_typography_line_height": {
+                                            "unit": "px",
+                                            "size": 26,
+                                            "sizes": []
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 6,
+                                            "sizes": []
+                                        },
+                                        "custom_css": "selector .elementor-icon-list-icon { display: none; }\nselector .elementor-icon-list-text { letter-spacing: 0.3px; }\nselector a .elementor-icon-list-text:hover { color: #1e3a8a !important; }"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "container"
+                },
+                {
+                    "id": "120ef80d",
+                    "settings": {
+                        "content_width": "boxed",
+                        "boxed_width": {
+                            "unit": "px",
+                            "size": 1280,
+                            "sizes": []
+                        },
+                        "flex_direction": "row",
+                        "flex_align_items": "center",
+                        "flex_justify_content": "space-between",
+                        "flex_wrap": "wrap",
+                        "padding": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "22",
+                            "bottom": "16",
+                            "left": "22",
+                            "isLinked": false
+                        },
+                        "border_border": "solid",
+                        "border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "border_color": "rgba(255,255,255,0.12)"
+                    },
+                    "elements": [
+                        {
+                            "id": "51f78059",
+                            "settings": {
+                                "editor": "<p>© 2026 Emrose E-World. All rights reserved. &nbsp; <a href=\"/terms-and-conditions/\">Terms &amp; Conditions</a> &nbsp; <a href=\"/privacy-policy/\">Privacy Policy</a></p>",
+                                "align": "left",
+                                "text_color": "#c9d6e6",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Zilla Slab",
+                                "typography_font_size": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "typography_font_weight": "500",
+                                "typography_line_height": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "typography_font_style": "italic",
+                                "custom_css": "selector p { margin: 0 0 12px; } selector p:last-child { margin-bottom: 0; }"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "45484791",
+                            "settings": {
+                                "social_icon_list": [
+                                    {
+                                        "social_icon": {
+                                            "value": "fab fa-facebook-f",
+                                            "library": "fa-brands"
+                                        },
+                                        "link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_id": "35ce1d4"
+                                    },
+                                    {
+                                        "social_icon": {
+                                            "value": "fab fa-linkedin-in",
+                                            "library": "fa-brands"
+                                        },
+                                        "link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_id": "13b5bfe"
+                                    },
+                                    {
+                                        "social_icon": {
+                                            "value": "fab fa-x-twitter",
+                                            "library": "fa-brands"
+                                        },
+                                        "link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_id": "9dd4e46"
+                                    }
+                                ],
+                                "shape": "circle",
+                                "align": "right",
+                                "icon_color": "custom",
+                                "icon_primary_color": "rgba(255,255,255,0.12)",
+                                "icon_secondary_color": "#d7deea",
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 13,
+                                    "sizes": []
+                                },
+                                "icon_size_mobile": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "icon_padding": {
+                                    "unit": "em",
+                                    "size": 0.55000000000000004,
+                                    "sizes": []
+                                },
+                                "icon_spacing": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "row_gap": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "social-icons",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "EMROSE — Footer",
+    "type": "footer"
+}

@@ -1,0 +1,268 @@
+{
+    "content": [
+        {
+            "id": "2412748f",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "20",
+                    "row": "20",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 20
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "22",
+                    "bottom": "64",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#f3f4f6",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "22",
+                    "bottom": "40",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "32",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "9465e54",
+                    "settings": {
+                        "title": "Terms and Conditions",
+                        "header_size": "h1",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 56,
+                            "sizes": []
+                        },
+                        "typography_line_height": {
+                            "unit": "px",
+                            "size": 68,
+                            "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                            "unit": "px",
+                            "size": 38,
+                            "sizes": []
+                        },
+                        "typography_line_height_tablet": {
+                            "unit": "px",
+                            "size": 46,
+                            "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "typography_line_height_mobile": {
+                            "unit": "px",
+                            "size": 38,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "2aadfef4",
+            "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1280,
+                    "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                    "column": "20",
+                    "row": "20",
+                    "unit": "px",
+                    "isLinked": true,
+                    "size": 20
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "22",
+                    "bottom": "80",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "22",
+                    "bottom": "56",
+                    "left": "22",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "44",
+                    "right": "20",
+                    "bottom": "48",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "5e24b50f",
+                    "settings": {
+                        "editor": "<p>Welcome to Emrose E-World! These terms and conditions outline the rules and regulations for the use of Emrose E-World&rsquo;s website and services.</p>\n                <p>By accessing this website and using our services, you accept these terms and conditions in full. If you disagree with these terms and conditions or any part of these terms and conditions, you must not use this website or our services.</p>\n\n                <h2>1. Definitions</h2>\n                <p>In these terms and conditions:</p>\n                <ul>\n                    <li>&ldquo;We&rdquo;, &ldquo;Us&rdquo;, or &ldquo;Our&rdquo; refers to Emrose E-World.</li>\n                    <li>&ldquo;You&rdquo; or &ldquo;Your&rdquo; refers to the user or viewer of our website.</li>\n                    <li>&ldquo;Services&rdquo; refers to the BIM engineering and accounting solutions provided by Emrose E-World.</li>\n                    <li>&ldquo;Website&rdquo; refers to Emrose E-World&rsquo;s website, accessible at [Insert Website Address Here].</li>\n                </ul>\n\n                <h2>2. Use of Website</h2>\n                <p>This website is intended for informational purposes and to facilitate the provision of our services. You agree to use the website only for lawful purposes and in a way that does not infringe the rights of, restrict, or inhibit anyone else&rsquo;s use and enjoyment of the website.</p>\n\n                <h2>3. Services Offered</h2>\n                <p>Emrose E-World provides BIM engineering and accounting solutions. The specifics of these services, including pricing and deliverables, will be outlined in separate agreements or contracts.</p>\n\n                <h2>4. Intellectual Property</h2>\n                <p>The content, layout, design, data, graphics, and other materials on this website are protected by intellectual property laws and are owned by Emrose E-World or its licensors. You may not reproduce, distribute, modify, or otherwise use any of the content without our prior written consent.</p>\n\n                <h2>5. User Accounts</h2>\n                <p>If any part of our website requires you to create an account, you are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer. You agree to accept responsibility for all activities that occur under your account or password.</p>\n\n                <h2>6. Limitation of Liability</h2>\n                <p>To the fullest extent permitted by applicable law, Emrose E-World shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from (a) your use or inability to use the website or services; (b) any unauthorized access to or use of our servers and/or any personal information stored therein; (c) any interruption or cessation of transmission to or from our website; (d) any bugs, viruses, trojan horses, or the like that may be transmitted to or through our website by any third party; (e) any errors or omissions in any content or for any loss or damage of any kind incurred as a result of your use of any content posted, emailed, transmitted, or otherwise made available via the website.</p>\n\n                <h2>7. Indemnification</h2>\n                <p>You agree to indemnify and hold Emrose E-World harmless from any claim or demand, including reasonable attorneys&rsquo; fees, made by any third party due to or arising out of your breach of these terms and conditions, or your violation of any law or the rights of a third party.</p>\n\n                <h2>8. Privacy Policy</h2>\n                <p>Your use of this website is also governed by our <a href=\"/privacy-policy/\">Privacy Policy</a>. Please review our Privacy Policy, which is incorporated into these terms and conditions by reference, to understand our practices.</p>\n\n                <h2>9. Governing Law</h2>\n                <p>These terms and conditions shall be governed by and construed in accordance with the laws of [Insert Jurisdiction Here], without regard to its conflict of law provisions.</p>\n\n                <h2>10. Changes to Terms and Conditions</h2>\n                <p>Emrose E-World reserves the right to modify or revise these terms and conditions at any time. We will notify you of any changes by posting the new terms and conditions on this page. Your continued use of the website after any such changes constitutes your acceptance of the new terms and conditions.</p>\n\n                <h2>11. Contact Information</h2>\n                <p>If you have any questions about these terms and conditions, please contact us at:</p>\n                <p>\n                    Emrose E-World<br>\n                    [Insert Address Here]<br>\n                    [Insert Email Address Here]<br>\n                    [Insert Phone Number Here]\n                </p>\n\n                <h2>12. Entire Agreement</h2>\n                <p>These terms and conditions, together with our Privacy Policy, constitute the entire agreement between you and Emrose E-World concerning your use of the website and services.</p>\n\n                <h2>13. Severability</h2>\n                <p>If any provision of these terms and conditions is found to be unenforceable or invalid under any applicable law, such unenforceability or invalidity shall not render these terms and conditions unenforceable or invalid as a whole, and such provisions shall be deleted without affecting the remaining provisions herein.</p>\n\n                <h2>14. Waiver</h2>\n                <p>The failure of Emrose E-World to enforce any right or provision of these terms and conditions will not be deemed a waiver of such right or provision.</p>",
+                        "align": "left",
+                        "text_color": "#414a57",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Zilla Slab",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 16,
+                            "sizes": []
+                        },
+                        "typography_line_height": {
+                            "unit": "px",
+                            "size": 24,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "400"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "elementor_header_footer",
+        "hide_title": "yes",
+        "margin": {
+            "unit": "px",
+            "top": "",
+            "right": "",
+            "bottom": "",
+            "left": "",
+            "isLinked": true
+        },
+        "padding": {
+            "unit": "px",
+            "top": "",
+            "right": "",
+            "bottom": "",
+            "left": "",
+            "isLinked": true
+        },
+        "background_background": "",
+        "background_color": "",
+        "background_color_stop": {
+            "unit": "%",
+            "size": 0,
+            "sizes": []
+        },
+        "background_color_b": "#f2295b",
+        "background_color_b_stop": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+        },
+        "background_gradient_type": "linear",
+        "background_gradient_angle": {
+            "unit": "deg",
+            "size": 180,
+            "sizes": []
+        },
+        "background_gradient_position": "center center",
+        "background_image": {
+            "url": "",
+            "id": "",
+            "size": ""
+        },
+        "background_position": "",
+        "background_xpos": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+        },
+        "background_ypos": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+        },
+        "background_attachment": "",
+        "background_repeat": "",
+        "background_size": "",
+        "background_bg_width": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+        },
+        "background_video_link": "",
+        "background_video_start": "",
+        "background_video_end": "",
+        "background_play_once": "",
+        "background_play_on_mobile": "",
+        "background_privacy_mode": "",
+        "background_video_fallback": {
+            "url": "",
+            "id": "",
+            "size": ""
+        },
+        "background_slideshow_gallery": [],
+        "background_slideshow_loop": "yes",
+        "background_slideshow_slide_duration": 5000,
+        "background_slideshow_slide_transition": "fade",
+        "background_slideshow_transition_duration": 500,
+        "background_slideshow_background_size": "",
+        "background_slideshow_background_position": "",
+        "background_slideshow_lazyload": "",
+        "background_slideshow_ken_burns": "",
+        "background_slideshow_ken_burns_zoom_direction": "in",
+        "custom_css": "",
+        "scroll_snap": "",
+        "scroll_snap_position": "",
+        "scroll_snap_padding": {
+            "unit": "px",
+            "size": "",
+            "sizes": []
+        },
+        "force_stop": ""
+    },
+    "version": "0.4",
+    "title": "Terms and Conditions",
+    "type": "wp-page"
+}

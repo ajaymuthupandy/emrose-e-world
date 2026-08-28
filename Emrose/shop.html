@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopping Upgraded &ndash; Emrose E-World</title>
+<meta name="description" content="Ready-to-use residential plan drawings from Emrose E-World. Precision-driven BIM engineering and reliable accounting solutions for modern businesses.">
+<link rel="icon" href="assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355-150x150.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+/* Shop Hero Section */
+.shop-hero {
+    position: relative;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    overflow: hidden;
+}
+
+.shop-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('assets/img/tenweb_media_szmxzoscm.webp') center/cover no-repeat;
+    opacity: 0.3;
+}
+
+.shop-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.shop-hero__content {
+    max-width: 600px;
+}
+
+.shop-hero__title {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #fff;
+    margin: 0 0 20px;
+}
+
+.shop-hero__text {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0 0 32px;
+}
+
+.shop-hero__btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 32px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.shop-hero__btn:hover {
+    background: #2d4aa8;
+    transform: translateY(-2px);
+}
+
+/* Products Section */
+.shop-products {
+    padding: 60px 0 80px;
+    background: #fff;
+}
+
+.shop-products__title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 32px;
+    text-align: center;
+}
+
+/* Horizontal Scroll Container */
+.products-scroll {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 10px 0 20px;
+    margin: 0 -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.products-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.products-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.products-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.products-scroll::-webkit-scrollbar-thumb:hover {
+    background: #aaa;
+}
+
+/* Product Card */
+.product-card {
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Sale Badge */
+.product-card__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+/* Product Image */
+.product-card__media {
+    display: block;
+    aspect-ratio: 1 / 1;
+    background: #f8f8f8;
+    overflow: hidden;
+}
+
+.product-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 20px;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-card__media img {
+    transform: scale(1.05);
+}
+
+/* Product Body */
+.product-card__body {
+    padding: 16px 20px 20px;
+    text-align: center;
+}
+
+.product-card__title {
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #000;
+    margin: 0 0 10px;
+}
+
+.product-card__title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.product-card__title a:hover {
+    color: var(--accent);
+}
+
+.product-card__price {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: #000;
+    margin: 0 0 14px;
+}
+
+.product-card__price del {
+    color: #999;
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.product-card__price ins {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.product-card__btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.product-card__btn:hover {
+    background: #2d4aa8;
+}
+
+/* WooCommerce Message */
+.woocommerce-message {
+    background: #f0f7ff;
+    border-left: 4px solid var(--accent);
+    padding: 15px 20px;
+    margin-bottom: 24px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: #333;
+    display: none;
+    border-radius: 0 4px 4px 0;
+}
+
+.woocommerce-message.show {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.woocommerce-message a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.woocommerce-message a:hover {
+    text-decoration: underline;
+}
+
+/* Product card stagger animations */
+.products-scroll.reveal-stagger > .product-card.reveal:nth-child(1) { transition-delay: 0s; }
+.products-scroll.reveal-stagger > .product-card.reveal:nth-child(2) { transition-delay: 0.1s; }
+.products-scroll.reveal-stagger > .product-card.reveal:nth-child(3) { transition-delay: 0.2s; }
+.products-scroll.reveal-stagger > .product-card.reveal:nth-child(4) { transition-delay: 0.3s; }
+.products-scroll.reveal-stagger > .product-card.reveal:nth-child(5) { transition-delay: 0.4s; }
+
+/* Hero content stagger */
+.shop-hero__content .reveal:nth-child(1) { transition-delay: 0.2s; }
+.shop-hero__content .reveal:nth-child(2) { transition-delay: 0.4s; }
+.shop-hero__content .reveal:nth-child(3) { transition-delay: 0.6s; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .shop-hero__content {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .shop-hero {
+        min-height: 60vh;
+        text-align: center;
+    }
+    .shop-hero__content {
+        max-width: 100%;
+    }
+    .shop-hero__title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+    .shop-hero__text {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .shop-hero__btn {
+        padding: 12px 28px;
+    }
+    .shop-products {
+        padding: 40px 0 60px;
+    }
+    .shop-products__title {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+    .products-scroll {
+        gap: 16px;
+        margin: 0 -16px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    .product-card {
+        flex: 0 0 260px;
+    }
+    .product-card__body {
+        padding: 14px 16px 18px;
+    }
+    .product-card__title {
+        font-size: 14px;
+    }
+    .product-card__price {
+        font-size: 14px;
+    }
+    .product-card__btn {
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .shop-hero {
+        min-height: 50vh;
+        padding: 60px 0;
+    }
+    .shop-hero__title {
+        font-size: 24px;
+    }
+    .shop-hero__text {
+        font-size: 15px;
+    }
+    .product-card {
+        flex: 0 0 220px;
+    }
+    .product-card__media img {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+<body data-od-id="page-shop">
+
+<header class="emrose-premium-header" role="banner" data-od-id="site-header">
+    <div class="emrose-header-shell">
+        <div class="emrose-header-wrap">
+            <div class="emrose-logo-area">
+                <a class="emrose-logo-link" href="index.html"><img src="assets/img/Emrose-E-World-Logo-Final-scaled-e1772373098355.png" alt="Emrose E-World Logo"></a>
+            </div>
+            <button class="emrose-mobile-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav class="emrose-nav-area" aria-label="Primary Menu">
+                <ul class="emrose-main-menu">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="career-corner.html">Careers</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li class="emrose-services-item">
+                        <div class="emrose-services-trigger">
+                            <a class="emrose-services-main-link" href="services.html">Services</a>
+                            <button class="emrose-services-toggle" type="button" aria-label="Open Services Menu">
+                                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.51a.75.75 0 01-1.08 0l-4.25-4.51a.75.75 0 01.02-1.06z" clip-rule="evenodd"></path></svg>
+                            </button>
+                        </div>
+                        <div class="emrose-mega-menu">
+                            <div class="emrose-mega-grid">
+                                <div class="emrose-mega-col">
+                                    <h4 class="emrose-mega-title"><a class="emrose-mega-heading-link" href="services.html#bim-consulting">BIM Consulting Services</a></h4>
+                                    <ul class="emrose-mega-list">
+                                        <li><span>Implementation &amp; Strategy</span></li>
+                                        <li><span>BIM Coordination &amp; Clash Deduction</span></li>
+                                        <li><span>3D Modeling and Content Creation</span></li>
+                                        <li><span>Others</span></li>
+                                    </ul>
+                                </div>
+                                <div class="emrose-mega-col">
+                                    <h4 class="emrose-mega-title"><a class="emrose-mega-heading-link" href="services.html#cad-drafting">CAD Drafting Services</a></h4>
+                                    <ul class="emrose-mega-list">
+                                        <li><span>Piping</span></li>
+                                        <li><span>Fire Fighting &amp; Protection System</span></li>
+                                        <li><span>HVAC</span></li>
+                                        <li><span>PHE</span></li>
+                                        <li><span>Electrical / ELV</span></li>
+                                        <li><span>Architectural</span></li>
+                                        <li><span>Structural</span></li>
+                                    </ul>
+                                </div>
+                                <div class="emrose-mega-col">
+                                    <h4 class="emrose-mega-title"><a class="emrose-mega-heading-link" href="services.html#bim-modeling">BIM Modeling Services</a></h4>
+                                    <ul class="emrose-mega-list">
+                                        <li><span>Piping</span></li>
+                                        <li><span>Fire Fighting &amp; Protection System</span></li>
+                                        <li><span>HVAC</span></li>
+                                        <li><span>PHE</span></li>
+                                        <li><span>Electrical / ELV</span></li>
+                                    </ul>
+                                </div>
+                                <div class="emrose-mega-col">
+                                    <h4 class="emrose-mega-title"><a class="emrose-mega-heading-link" href="services.html#deputation-services">Deputation Services</a></h4>
+                                    <ul class="emrose-mega-list">
+                                        <li><span>BIM Modeler</span></li>
+                                        <li><span>CAD Draughtsman</span></li>
+                                        <li><span>Designer Professional</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="shop.html">Shop</a></li>
+                </ul>
+            </nav>
+            <div class="emrose-header-cta">
+                <a class="emrose-contact-btn" href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="site-main">
+
+    <!-- Hero Section -->
+    <section class="shop-hero" data-od-id="shop-hero">
+        <div class="container">
+            <div class="shop-hero__content">
+                <h1 class="shop-hero__title reveal">Innovative BIM &amp; Engineering Solutions</h1>
+                <p class="shop-hero__text reveal">Emrose E-World delivers precision-driven BIM engineering and reliable accounting solutions for modern businesses.</p>
+                <a href="#products" class="shop-hero__btn reveal">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="shop-products" id="products" data-od-id="shop-products">
+        <div class="container">
+
+            <!-- WooCommerce Message (shows after add to cart) -->
+            <div class="woocommerce-message" id="cartMessage">
+                <a href="cart.html" class="button wc-forward">View cart</a>
+                <span class="message-text"></span>
+            </div>
+
+            <h2 class="shop-products__title reveal">Residential Plan Drawings</h2>
+
+            <div class="products-scroll reveal-stagger">
+
+                <!-- Product 1: North Facing -->
+                <article class="product-card reveal" data-product-id="north-facing" data-product-name="North Facing Residential Plan" data-product-price="400" data-product-img="assets/img/North-Facing.png">
+                    <span class="product-card__badge">Sale</span>
+                    <a href="product/north-facing-residential-plan.html" class="product-card__media">
+                        <img src="assets/img/North-Facing-300x300.png" alt="North Facing Residential Plan">
+                    </a>
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            <a href="product/north-facing-residential-plan.html">North Facing Residential Plan</a>
+                        </h3>
+                        <p class="product-card__price">
+                            <del>₹450.00</del>
+                            <ins>₹400.00</ins>
+                        </p>
+                        <button type="button" class="product-card__btn" data-add-to-cart>Add to cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 2: South Facing -->
+                <article class="product-card reveal" data-product-id="south-facing" data-product-name="South Facing Residential Plan" data-product-price="300" data-product-img="assets/img/South-Facing.png">
+                    <span class="product-card__badge">Sale</span>
+                    <a href="product/south-facing-residential-plan.html" class="product-card__media">
+                        <img src="assets/img/South-Facing-300x300.png" alt="South Facing Residential Plan">
+                    </a>
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            <a href="product/south-facing-residential-plan.html">South Facing Residential Plan</a>
+                        </h3>
+                        <p class="product-card__price">
+                            <del>₹350.00</del>
+                            <ins>₹300.00</ins>
+                        </p>
+                        <button type="button" class="product-card__btn" data-add-to-cart>Add to cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 3: West Facing -->
+                <article class="product-card reveal" data-product-id="west-facing" data-product-name="West Facing Residential Plan" data-product-price="300" data-product-img="assets/img/West-Facing.png">
+                    <span class="product-card__badge">Sale</span>
+                    <a href="product/west-facing-residential-plan.html" class="product-card__media">
+                        <img src="assets/img/West-Facing-300x300.png" alt="West Facing Residential Plan">
+                    </a>
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            <a href="product/west-facing-residential-plan.html">West Facing Residential Plan</a>
+                        </h3>
+                        <p class="product-card__price">
+                            <del>₹350.00</del>
+                            <ins>₹300.00</ins>
+                        </p>
+                        <button type="button" class="product-card__btn" data-add-to-cart>Add to cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 4: East Facing -->
+                <article class="product-card reveal" data-product-id="east-facing" data-product-name="East Facing Residential Plan" data-product-price="300" data-product-img="assets/img/East-Facing.png">
+                    <span class="product-card__badge">Sale</span>
+                    <a href="product/east-facing-residential-plan.html" class="product-card__media">
+                        <img src="assets/img/East-Facing-300x300.png" alt="East Facing Residential Plan">
+                    </a>
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            <a href="product/east-facing-residential-plan.html">East Facing Residential Plan</a>
+                        </h3>
+                        <p class="product-card__price">
+                            <del>₹350.00</del>
+                            <ins>₹300.00</ins>
+                        </p>
+                        <button type="button" class="product-card__btn" data-add-to-cart>Add to cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 5: First Floor -->
+                <article class="product-card reveal" data-product-id="first-floor" data-product-name="First Floor Residential Plan" data-product-price="200" data-product-img="assets/img/First-Floor.png">
+                    <span class="product-card__badge">Sale</span>
+                    <a href="product/first-floor-residential-plan.html" class="product-card__media">
+                        <img src="assets/img/First-Floor-300x300.png" alt="First Floor Residential Plan">
+                    </a>
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            <a href="product/first-floor-residential-plan.html">First Floor Residential Plan</a>
+                        </h3>
+                        <p class="product-card__price">
+                            <del>₹250.00</del>
+                            <ins>₹200.00</ins>
+                        </p>
+                        <button type="button" class="product-card__btn" data-add-to-cart>Add to cart</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="emrose-footer-v2" data-od-id="site-footer">
+    <div class="footer-shell">
+        <div class="footer-top">
+            <div class="brand-col">
+                <span class="brand-kicker">Professional Support Services</span>
+                <h3 class="brand-title">Emrose E-World</h3>
+                <p class="brand-text">Delivering dependable drafting, accounting, and business support solutions with a focus on precision, professionalism, and long-term client value.</p>
+                <a class="footer-btn" href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Design &amp; Drafting</h4>
+                <ul>
+                    <li><a href="services.html#cad-drafting">AutoCAD</a></li>
+                    <li><a href="services.html#bim-consulting">BIM</a></li>
+                    <li><a href="services.html#deputation-services">Deputation</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Accounting</h4>
+                <ul>
+                    <li><a href="services.html#accounting">Maintaining Accounts</a></li>
+                    <li><a href="services.html#accounting">Direct &amp; Indirect Taxes</a></li>
+                    <li><a href="services.html#registrations">Registration Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <div class="footer-copy">© 2026 Emrose E-World. All rights reserved.</div>
+            <div class="footer-links">
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+                <a href="#" aria-label="Twitter">x</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+<script>
+(function() {
+    'use strict';
+
+    // Cart functionality
+    var cart = JSON.parse(localStorage.getItem('emroseCart') || '[]');
+    var cartMessage = document.getElementById('cartMessage');
+    var addToCartBtns = document.querySelectorAll('[data-add-to-cart]');
+
+    function updateMessage(productName) {
+        if (cartMessage) {
+            cartMessage.querySelector('.message-text').textContent = '"' + productName + '" has been added to your cart.';
+            cartMessage.classList.add('show');
+            cartMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    }
+
+    function addToCart(product) {
+        var existing = cart.find(function(item) { return item.id === product.id; });
+        if (existing) {
+            existing.qty++;
+        } else {
+            cart.push({
+                id: product.id,
+                name: product.name,
+                price: product.price,
+                img: product.img,
+                qty: 1
+            });
+        }
+        localStorage.setItem('emroseCart', JSON.stringify(cart));
+        updateMessage(product.name);
+    }
+
+    // Add to cart button handlers
+    addToCartBtns.forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            var productEl = this.closest('[data-product-id]');
+            if (productEl) {
+                var product = {
+                    id: productEl.dataset.productId,
+                    name: productEl.dataset.productName,
+                    price: parseFloat(productEl.dataset.productPrice),
+                    img: productEl.dataset.productImg
+                };
+
+                addToCart(product);
+
+                // Visual feedback
+                var originalText = this.textContent;
+                this.textContent = 'Added!';
+                this.disabled = true;
+
+                setTimeout(function() {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 1500);
+            }
+        });
+    });
+
+    // Reveal animations
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealEls.forEach(function(el) {
+            observer.observe(el);
+        });
+    } else {
+        revealEls.forEach(function(el) {
+            el.classList.add('is-visible');
+        });
+    }
+})();
+</script>
+</body>
+</html>

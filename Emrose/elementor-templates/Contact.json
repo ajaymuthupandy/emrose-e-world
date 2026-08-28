@@ -1,0 +1,755 @@
+{
+  "title": "Contact",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "fc10cb1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-start",
+        "min_height": {
+          "unit": "vh",
+          "size": 45,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#101722",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#000000",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.65,
+          "sizes": []
+        },
+        "background_image": {
+          "url": "https://emrose-clone.vercel.app/assets/img/tenweb_media_sfvxy5l1r.webp",
+          "id": "",
+          "source": "url",
+          "size": "",
+          "alt": ""
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "2c96ed9",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px",
+              "isLinked": true,
+              "size": 16
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "6da55d1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "elements": [],
+              "settings": {
+                "title": "Contact Us",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 57,
+                  "sizes": []
+                }
+              }
+            },
+            {
+              "id": "31dc91b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "elements": [],
+              "settings": {
+                "editor": "<p>Talk to our drafting and accounting teams about your next project.</p>",
+                "align": "left",
+                "text_color": "#FFFCFC",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60f7b10",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "5a8e588",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "c52b2b0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "66768ba",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-map-marker-alt",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "Our Location",
+                    "description_text": "Come see us at No. 12, Surapet Main Road, Vinayagapuram, Chennai – 600099. We welcome you to discuss your project requirements in person.",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "d5af002",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "a2b1992",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-phone",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "Call Us",
+                    "description_text": "Phone: 7010001861 / 9710539409",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8faeee6",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 31,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#e8edf5",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "853cc61",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "elements": [],
+                  "settings": {
+                    "selected_icon": {
+                      "value": "fas fa-envelope",
+                      "library": "fa-solid"
+                    },
+                    "title_text": "Email Us",
+                    "description_text": "Contact us at gmroseeworld@gmail.com or arighnieworld@gmail.com. We are here to help with your engineering and accounting needs.",
+                    "title_color": "#000000",
+                    "description_color": "#414a57",
+                    "primary_color": "#3A5BCC",
+                    "position": "top",
+                    "title_size": "h5",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Montserrat",
+                    "title_typography_font_weight": "700"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0afa980",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "56",
+          "right": "22",
+          "bottom": "56",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#ECECEC"
+      },
+      "elements": [
+        {
+          "id": "3b5c58a",
+          "elType": "widget",
+          "widgetType": "html",
+          "elements": [],
+          "settings": {
+            "html": "\n<div style=\"border-radius:8px;overflow:hidden;height:420px\">\n<iframe title=\"Emrose E-World office location\" src=\"https://www.google.com/maps?q=No.%2012%2C%20Surapet%20Main%20Road%2C%20Vinayagapuram%2C%20Chennai%20600099&output=embed\" width=\"100%\" height=\"420\" style=\"border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" allowfullscreen></iframe>\n</div>\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc040c4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1280,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "20",
+          "row": "20",
+          "unit": "px",
+          "isLinked": true,
+          "size": 20
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "22",
+          "bottom": "80",
+          "left": "22",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ee9ed6d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1280,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "unit": "px",
+              "isLinked": true,
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "2cba779",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "df4f6f7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p style=\"letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3A5BCC\">Get in touch</p>",
+                    "align": "left",
+                    "text_color": "#3A5BCC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "1485008",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "elements": [],
+                  "settings": {
+                    "title": "Let&rsquo;s discuss your project",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#000000",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Open Sans",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "16059c2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "elements": [],
+                  "settings": {
+                    "editor": "<p>Send us the discipline, scope and programme. We will respond with a practical plan, a delivery schedule and a clear price.</p>",
+                    "align": "left",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    }
+                  }
+                },
+                {
+                  "id": "39f95ac",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "elements": [],
+                  "settings": {
+                    "icon_list": [
+                      {
+                        "_id": "5598bdd",
+                        "text": "No. 12, Surapet Main Road, Vinayagapuram, Chennai – 600099",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "18c30e0",
+                        "text": "7010001861 / 9710539409",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      },
+                      {
+                        "_id": "884300d",
+                        "text": "gmroseeworld@gmail.com · arighnieworld@gmail.com",
+                        "selected_icon": {
+                          "value": "fas fa-circle",
+                          "library": "fa-solid"
+                        }
+                      }
+                    ],
+                    "icon_color": "#3A5BCC",
+                    "text_color": "#414a57",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "00ce5c7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1280,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "unit": "px",
+                  "isLinked": true,
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "f3206c1",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "elements": [],
+                  "settings": {
+                    "html": "\n<style>\n.emr-form{background:#fff;border:1px solid #e8edf5;border-radius:8px;padding:28px}\n.emr-form h3{margin:0 0 18px;font-family:Open Sans,sans-serif}\n.emr-form label{display:block;font:600 14px Montserrat,sans-serif;margin:0 0 6px}\n.emr-form input,.emr-form textarea{width:100%;box-sizing:border-box;border:1px solid #d5dbe6;border-radius:4px;padding:12px;margin:0 0 14px;font:16px Montserrat,sans-serif}\n.emr-form textarea{min-height:140px}\n.emr-form button{background:#3A5BCC;color:#fff;border:0;border-radius:4px;padding:12px 24px;font:500 14px Open Sans,sans-serif;cursor:pointer}\n.emr-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n@media(max-width:700px){.emr-grid{grid-template-columns:1fr}}\n</style>\n<form class=\"emr-form\" action=\"https://formsubmit.co/gmroseeworld@gmail.com\" method=\"POST\">\n  <h3>Contact Us</h3>\n  <input type=\"hidden\" name=\"_subject\" value=\"New contact from Emrose E-World website\">\n  <input type=\"hidden\" name=\"_captcha\" value=\"false\">\n  <div class=\"emr-grid\">\n    <div><label>Name</label><input type=\"text\" name=\"name\" required></div>\n    <div><label>Email</label><input type=\"email\" name=\"email\" required></div>\n  </div>\n  <label>Phone</label><input type=\"tel\" name=\"phone\">\n  <label>Subject</label><input type=\"text\" name=\"subject\">\n  <label>Message</label><textarea name=\"message\" required></textarea>\n  <button type=\"submit\">Submit</button>\n</form>\n"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

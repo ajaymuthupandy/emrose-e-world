@@ -1,0 +1,22 @@
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Vercel local link
+.vercel/
+
+# Preserved history of the old Emrose-clone repo
+Emrose/_git_backup_emrose_clone/
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
