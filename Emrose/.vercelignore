@@ -1,0 +1,16 @@
+# Preserved git history of the old Emrose-clone repo
+_git_backup_emrose_clone/
+
+# Server-side / WordPress tooling - must never be publicly served
+scripts/
+
+# Source + handoff material, not part of the served site
+elementor-templates/
+emrose-e-world.zip
+DESIGN-HANDOFF.md
+DESIGN-MANIFEST.json
+image.png
+
+# Local env
+.env
+.env.*
